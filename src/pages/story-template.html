@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{BRAND}} on Yozo: {{TITLE_PLAIN}} | Yozo</title>
+<meta name="description" content="{{BRAND}} on Yozo, in their own words: {{TITLE_PLAIN}}">
+<link rel="canonical" href="/stories/{{SLUG}}.html">
+<meta property="og:title" content="{{BRAND}} on Yozo">
+<meta property="og:description" content="{{TITLE_PLAIN}}">
+<meta property="og:type" content="article">
+<meta property="og:image" content="/assets/img/og-features.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/kit.css">
+<link rel="stylesheet" href="/css/clean.css">
+</head>
+<body id="top" class="yk-clean cl-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="yk-progress" data-progress aria-hidden="true"><i></i></div>
+
+{{CHROME}}
+
+<main id="main">
+  <div class="container">
+    <nav class="yk-crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="{{HOME_URL}}">Home</a></li><li><a href="/stories/">Customer stories</a></li><li aria-current="page">{{BRAND}}</li></ol>
+    </nav>
+  </div>
+
+  <div class="container">
+    <header class="yk-story-hero">
+      <div>
+        <span class="eyebrow">Customer story · {{BRAND}}</span>
+        <h1>{{TITLE}}</h1>
+        <div class="yk-story-hero__meta">
+          <span class="chip chip--lime">In their own words</span>
+          <span class="chip">Yozo customer</span>
+        </div>
+      </div>
+      <aside class="yk-results-card" aria-label="Yozo across every brand">
+        <h2>Yozo, across every brand</h2>
+        <ul><li><b>9M+</b><span>emails sent</span></li><li><b>30%+</b><span>open rate</span></li><li><b>1,000+</b><span>brands sending</span></li></ul>
+      </aside>
+    </header>
+
+    <div class="yk-story-body">
+      <figure class="cl-review">
+        <span class="cl-review__mono" aria-hidden="true">{{INITIALS}}</span>
+        <blockquote>
+          {{QUOTE}}
+        </blockquote>
+        <figcaption>{{BRAND}}</figcaption>
+      </figure>
+
+      <h2>What {{BRAND}} points to</h2>
+      <ul>{{MENTIONS}}</ul>
+    </div>
+  </div>
+
+  <section class="yk-related" aria-labelledby="rel-title">
+    <div class="container">
+      <div class="yk-head"><span class="eyebrow">More from Yozo customers</span><h2 id="rel-title">Two more brands, in their words</h2></div>
+      <div class="yk-related__grid" data-related>
+        {{RELATED}}
+      </div>
+    </div>
+  </section>
+
+  <section class="yk-closer">
+    <div class="container yk-closer__grid">
+      <a class="yk-closer__link" href="https://yozo.ai/app/home" rel="noopener">
+        <span>Idea to inbox<br>in seconds</span>
+        <span class="yk-closer__circle" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <div class="yk-closer__side">
+        <p>Join 1,000+ brands sending with Yozo. Shopify, Salla and WooCommerce.</p>
+        <div class="cl-closer__btns">
+          <a class="cl-btn cl-btn--lime" href="https://yozo.ai/app/home" rel="noopener">Try Yozo</a>
+          <a class="cl-btn cl-btn--line-light" href="{{HOME_URL}}#start" data-demo-open>Book a demo</a>
+        </div>
+        <small>Guided setup with our team from day one</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{FOOTER}}
+<script src="/js/kit.js" defer></script>
+</body>
+</html>

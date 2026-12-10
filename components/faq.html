@@ -1,0 +1,88 @@
+<!-- FAQ accordion
+     Pattern 15 — adapted from omnisend.com (public UI), re-skinned for Yozo.
+     Docs: ../docs/faq.md  ·  Lives in the page as: .yk-faq
+-->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="yk-head yk-head--center" style="margin-bottom:clamp(26px,4vw,42px)">
+      <span class="eyebrow">Straight answers</span>
+      <h2 id="faq-title">Plans, credits and <span class="mark mark--cyan">what's included</span></h2>
+    </div>
+
+    <div class="yk-faq" data-accordion>
+      <div class="yk-faq__item" id="faq-1">
+        <h3 style="margin:0">
+          <button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="faq-1-panel" data-acc-btn>
+            <span>What&rsquo;s the cheapest plan?</span>
+            <span class="yk-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="yk-faq__panel" id="faq-1-panel" role="region" aria-labelledby="faq-1">
+          <div><p>Starter is $50/month (or $500/year), with 10,000 emails a month and $10 of WhatsApp/SMS credit. It includes the agent, popups, welcome flows, reviews and the unified inbox. Growth and Enterprise add volume and credit.</p></div>
+        </div>
+      </div>
+
+      <div class="yk-faq__item" id="faq-2">
+        <h3 style="margin:0">
+          <button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="faq-2-panel" data-acc-btn>
+            <span>What do the paid plans cost?</span>
+            <span class="yk-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="yk-faq__panel" id="faq-2-panel" role="region" aria-labelledby="faq-2">
+          <div><p>Growth is $150/month, or $1,500/year (17% off). Enterprise is $500/month, or $5,000/year. Starter is $50/month or $500/year. They include 10,000, 200,000 or 500,000 emails a month respectively, WhatsApp and SMS credits, Zena chats, reviews, popups and the unified inbox. All charges are billed in USD every 30 days; there are no hidden fees or usage charges beyond the credits.</p></div>
+        </div>
+      </div>
+
+      <div class="yk-faq__item" id="faq-3">
+        <h3 style="margin:0">
+          <button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="faq-3-panel" data-acc-btn>
+            <span>How do message credits work?</span>
+            <span class="yk-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="yk-faq__panel" id="faq-3-panel" role="region" aria-labelledby="faq-3">
+          <div><p>Starter includes $10 of WhatsApp and SMS credit each cycle, Growth $50, Enterprise $150. Credit is drawn down at the carrier rate for the destination country. Email sends inside your plan allowance cost nothing extra. When credit runs out you top up — nothing switches off mid-campaign.</p></div>
+        </div>
+      </div>
+
+      <div class="yk-faq__item" id="faq-4">
+        <h3 style="margin:0">
+          <button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="faq-4-panel" data-acc-btn>
+            <span>Where does Zena answer?</span>
+            <span class="yk-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="yk-faq__panel" id="faq-4-panel" role="region" aria-labelledby="faq-4">
+          <div><p>On your site, Instagram, Messenger and WhatsApp — 24/7, from your catalogue and policies. Every thread lands in the unified inbox. Refunds, exchanges and high-value baskets can be set to hand off to a human automatically.</p></div>
+        </div>
+      </div>
+
+      <div class="yk-faq__item" id="faq-5">
+        <h3 style="margin:0">
+          <button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="faq-5-panel" data-acc-btn>
+            <span>Do I need WhatsApp approval or a short code?</span>
+            <span class="yk-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="yk-faq__panel" id="faq-5-panel" role="region" aria-labelledby="faq-5">
+          <div><p>WhatsApp Business templates are written by the agent and submitted for you; approval is Meta's call, usually minutes. SMS uses local sender IDs where supported. Consent is captured with the source and timestamp, and people who never opted in are never messaged.</p></div>
+        </div>
+      </div>
+
+      <div class="yk-faq__item" id="faq-6">
+        <h3 style="margin:0">
+          <button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="faq-6-panel" data-acc-btn>
+            <span>Can I move from Klaviyo or Mailchimp?</span>
+            <span class="yk-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="yk-faq__panel" id="faq-6-panel" role="region" aria-labelledby="faq-6">
+          <div><p>Yes. Profiles and consent import with status mapped, and the flows that earn are rebuilt in your voice. The old account can stay read-only while you compare. Enterprise includes a managed migration; on other plans the team will walk you through it.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="yk-faq__foot">Still deciding? <a href="/demo-landing.html#support">Ask the team</a> — a human replies in minutes.</p>
+  </div>
+</section>

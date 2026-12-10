@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animation lab — 1:1 extracted from omnisend.com | Yozo kit</title>
+<meta name="description" content="Every motion mechanic on the Omnisend home page, extracted with its exact frame speed, easing curve and trigger, and rebuilt verbatim.">
+<link rel="canonical" href="/animations/">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/kit.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="yk-progress" data-progress aria-hidden="true"><i></i></div>
+
+<div class="yk-announce" data-announce role="region" aria-label="Announcement">
+  <span class="yk-announce__tag">New</span>
+  <span>Zena AI now answers site chat, Instagram, Messenger and WhatsApp. <a href="/features/index.html#support">Meet Zena</a></span>
+  <button class="yk-announce__close" type="button" data-announce-close aria-label="Dismiss announcement">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<header class="yk-header" data-header>
+  <div class="yk-utility">
+    <div class="container container--wide yk-utility__group" style="justify-content: flex-end">
+      <a href="/demo-landing-a.html#support">Help center</a>
+      <a href="/demo-landing-a.html#start" data-demo-open>Book a demo</a>
+      <a href="/demo-landing-a.html#support">Agency partners</a>
+      <a href="/ar/" lang="ar" dir="rtl" hreflang="ar-SA" class="cl-lang-switch">العربية</a>
+      <span class="yk-utility__divider" aria-hidden="true"></span>
+      <button class="yk-icon-btn" type="button" data-search-open aria-label="Search the site">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" stroke="currentColor" stroke-width="1.7"/><path d="m10.6 10.6 3.6 3.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <a href="https://yozo.ai/app/home" rel="noopener">Log in
+        <svg width="5" height="9" viewBox="0 0 5 9" fill="none" aria-hidden="true"><path d="M1 7.5 3.6 4.86a1.2 1.2 0 0 0 0-1.72L1 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="container container--wide yk-nav">
+    <a class="yk-brand" href="/demo-landing-a.html" aria-label="Yozo home">
+      <span class="yk-brand__mark" aria-hidden="true">Y</span>
+      <span class="yk-brand__word">yozo</span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="yk-menu">
+        <li>
+          <button class="yk-menu__link" type="button" aria-expanded="false" aria-controls="mega-product" data-mega-trigger>
+            Features
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1.5 1.5 4.14 4.14a1.2 1.2 0 0 0 1.72 0L8.5 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </button>
+
+          <div class="yk-mega" id="mega-product" data-mega-panel>
+            <div class="yk-mega__grid">
+              <div>
+                <span class="yk-mega__col-title">Campaigns</span>
+                <div class="yk-mega__list">
+                  <a class="yk-mega__link" href="/features/campaigns.html">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16v11H4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg>
+                    <b>Email campaigns</b><small>One prompt. Copy, design and send.</small>
+                  </a>
+                  <a class="yk-mega__link" href="/features/index.html#retain">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2.5" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18" r="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 6H14a4 4 0 0 1 0 8h-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <b>WhatsApp &amp; SMS</b><small>Same agent, the channels they open.</small>
+                  </a>
+                  <a class="yk-mega__link" href="/features/index.html#support">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 12.5h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <b>Unified inbox</b><small>IG, Messenger, site chat and WhatsApp in one.</small>
+                  </a>
+                </div>
+              </div>
+
+              <div>
+                <span class="yk-mega__col-title">Capture &amp; convert</span>
+                <div class="yk-mega__list">
+                  <a class="yk-mega__link" href="/features/index.html#capture">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 8h5M18.5 5.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <b>Popups &amp; forms</b><small>Email and phone capture with consent.</small>
+                  </a>
+                  <a class="yk-mega__link" href="/features/index.html#reviews">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 9h8M8 13h8M8 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <b>Reviews</b><small>Collect and embed reviews on autopilot.</small>
+                  </a>
+                  <a class="yk-mega__link" href="/features/index.html#flows">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <b>Flows</b><small>Welcome, cart and win-back, written for you.</small>
+                  </a>
+                </div>
+              </div>
+
+              <div>
+                <span class="yk-mega__col-title">Yozo AI</span>
+                <div class="yk-roll" data-roll>
+                  <div class="yk-roll__track">
+                    <a class="yk-roll__item" href="/features/campaigns.html#agent">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Write the email</b>
+                      <p>One line in, a designed email on brand out.</p>
+                    </a>
+                    <a class="yk-roll__item" href="/features/index.html#support">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Zena answers</b>
+                      <p>24/7 chat on site, IG, Messenger and WhatsApp.</p>
+                    </a>
+                    <a class="yk-roll__item" href="/features/campaigns.html#agent">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Stay on brand</b>
+                      <p>Reads your site once, applies logo, colours and voice.</p>
+                    </a>
+                    <a class="yk-roll__item" href="/features/index.html#reviews">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Collect reviews</b>
+                      <p>Ask at the right moment, embed without code.</p>
+                    </a>
+                    <a class="yk-roll__item" href="/features/index.html#support">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> One inbox</b>
+                      <p>Every reply unified, assigned and searchable.</p>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="yk-mega__feature">
+                <span class="chip chip--lime" style="align-self:flex-start">One AI agent</span>
+                <h4>Idea to inbox in seconds.</h4>
+                <p>Connect Shopify, Salla or WooCommerce and launch your first campaign today.</p>
+                <a class="btn btn--lime btn--sm" href="/features/index.html">All features</a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li><a class="yk-menu__link" href="/demo-landing-a.html#migration">Migration</a></li>
+        <li><a class="yk-menu__link" href="/integrations/">Integrations</a></li>
+        <li><a class="yk-menu__link" href="/stories/">Customers</a></li>
+        <li><a class="yk-menu__link" href="/templates/">Templates</a></li>
+      </ul>
+    </nav>
+
+    <div class="yk-nav__spacer"></div>
+
+    <div class="yk-nav__actions">
+      <a class="btn btn--ghost btn--sm" href="/demo-landing-a.html#start" data-demo-open>Book a demo</a>
+      <a class="btn btn--sm" href="https://yozo.ai/app/home" rel="noopener">Try Yozo</a>
+      <button class="yk-burger" type="button" aria-expanded="false" aria-controls="drawer" data-drawer-open aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="yk-search" data-search role="dialog" aria-modal="true" aria-label="Search">
+  <div class="yk-search__panel">
+    <form class="yk-search__row" action="/search/" method="get" role="search">
+      <button class="yk-icon-btn" type="submit" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" stroke="currentColor" stroke-width="1.6"/><path d="m10.6 10.6 3.6 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="Search features, templates, stories…" data-search-input aria-label="Search features, templates and stories">
+      <button class="yk-icon-btn" type="button" data-search-close aria-label="Close search">
+        <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+    <p class="yk-search__hint">Popular</p>
+    <div class="yk-search__tags">
+      <a href="/features/campaigns.html">Email campaigns</a>
+      <a href="/features/index.html#retain">WhatsApp &amp; SMS</a>
+      <a href="/features/index.html#support">Zena AI chat</a>
+      <a href="/templates/">Templates</a>
+      <a href="/integrations/">Integrations</a>
+    </div>
+  </div>
+</div>
+
+<aside class="yk-drawer" id="drawer" data-drawer aria-label="Mobile menu" aria-hidden="true">
+  <div class="yk-drawer__panes">
+    <div class="yk-drawer__pane">
+      <div class="yk-drawer__top">
+        <a class="yk-brand" href="/demo-landing-a.html"><span class="yk-brand__mark" aria-hidden="true">Y</span><span class="yk-brand__word">yozo</span></a>
+        <button class="yk-drawer__close" type="button" data-drawer-close aria-label="Close menu">
+          <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <ul class="yk-drawer__nav">
+        <li><button type="button" data-drawer-nest>Features
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button></li>
+        <li><a href="/demo-landing-a.html#migration">Migration</a></li>
+        <li><a href="/integrations/">Integrations</a></li>
+        <li><a href="/stories/">Customers</a></li>
+        <li><a href="/templates/">Templates</a></li>
+        <li><a href="/ar/" lang="ar" dir="rtl" hreflang="ar-SA">النسخة العربية (السعودية)</a></li>
+      </ul>
+      <div class="yk-drawer__foot">
+        <a class="btn btn--block" href="https://yozo.ai/app/home" rel="noopener">Try Yozo</a>
+        <a class="btn btn--ghost btn--block" href="/demo-landing-a.html#start" data-demo-open>Book a demo</a>
+      </div>
+    </div>
+
+    <div class="yk-drawer__pane">
+      <div class="yk-drawer__top">
+        <button class="yk-drawer__back" type="button" data-drawer-back>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m10 4-4 4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Back
+        </button>
+        <button class="yk-drawer__close" type="button" data-drawer-close aria-label="Close menu">
+          <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="yk-drawer__group">
+        <span class="yk-drawer__group-title">Channels</span>
+        <a href="/features/campaigns.html">Email campaigns <small>Prompt to designed email</small></a>
+        <a href="/features/index.html#retain">WhatsApp &amp; SMS <small>Broadcast to opted-in customers</small></a>
+        <a href="/features/index.html#flows">Automated flows <small>Welcome, cart and win-back</small></a>
+        <a href="/features/index.html#support">Unified inbox <small>IG, Messenger, chat, WhatsApp</small></a>
+      </div>
+      <div class="yk-drawer__group">
+        <span class="yk-drawer__group-title">Yozo AI</span>
+        <a href="/features/campaigns.html#agent">AI email builder <small>Prompt to designed email</small></a>
+        <a href="/features/index.html#support">Zena AI chat <small>24/7 on site, IG and WhatsApp</small></a>
+        <a href="/features/index.html#reviews">Reviews <small>Collect and embed automatically</small></a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+
+<main id="main">
+  <div class="container">
+    <nav class="yk-crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/index.html">Pattern library</a></li><li aria-current="page">Animation lab</li></ol>
+    </nav>
+  </div>
+
+  <header class="anim-hero">
+    <div class="container">
+      <span class="eyebrow">Motion, extracted</span>
+      <h1>The actual Omnisend motion, <span class="mark">frame for frame.</span></h1>
+      <p>These are not “inspired by” timings. Every value below was pulled from the public Omnisend CSS or JS — the 0.5px-per-frame marquee, the 0.95 inertia decay, the 15× drag velocity, the 0.3s ease-out accordion — and rebuilt verbatim. Demos use Yozo content, same mechanics.</p>
+      <div class="anim-legend">
+        <span class="chip chip--lime">10 mechanics</span>
+        <span class="chip">Reference values</span>
+        <span class="chip">Reduced-motion aware</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <article class="anim" id="marquee">
+      <div>
+        <div class="anim__head"><span class="anim__num">01</span><div><h2>Drag marquee with inertia and centre snap</h2><p class="anim__src">.trusted-marquee · app.min.js</p></div></div>
+        <p class="anim__desc">The testimonial rail. It auto-advances at <code>0.5px</code> per frame, pauses on card hover or while a video plays, and throws the track on drag with a <code>0.95</code> per-frame decay. Releasing snaps the nearest card to the centre by easing <code>7%</code> of the remaining distance each frame. All children are cloned once so it never ends.</p>
+        <div class="anim__spec">
+          <div><b>Auto speed</b><span>0.5 px / frame</span></div>
+          <div><b>Gap</b><span>20 px</span></div>
+          <div><b>Inertia</b><span>velocity × 15, × 0.95 per frame</span></div>
+          <div><b>Snap</b><span>q += 0.07 × distance</span></div>
+          <div><b>Pause</b><span>hover card · video playing</span></div>
+          <div><b>Start</b><span>IntersectionObserver, then disconnect</span></div>
+        </div>
+        <div class="anim__foot"><span class="anim__tag">pointer events</span><span class="anim__tag">clone track</span><span class="anim__tag">will-change: transform</span></div>
+      </div>
+      <div class="anim__stage anim__stage--flush">
+        <div class="anim-marquee" data-anim-marquee tabindex="0" aria-label="Drag or arrow-key the rail">
+          <div class="anim-marquee__track" data-anim-track>
+            <div class="anim-mcard"><div class="anim-mcard__top" style="--mg:linear-gradient(140deg,#f7d9c4,#d98d5f)"></div><div class="anim-mcard__body"><b>Full Slang</b><small>“Even the email designs are handled.”</small></div></div>
+            <div class="anim-mcard"><div class="anim-mcard__top" style="--mg:linear-gradient(140deg,#e6fbfd,#5fd0e0)"></div><div class="anim-mcard__body"><b>Peach &amp; Mint</b><small>“On-brand, every time.”</small></div></div>
+            <div class="anim-mcard"><div class="anim-mcard__top" style="--mg:linear-gradient(140deg,#ffe3f6,#ff8fd0)"></div><div class="anim-mcard__body"><b>Smarty Snacks</b><small>“New features every week.”</small></div></div>
+            <div class="anim-mcard"><div class="anim-mcard__top" style="--mg:linear-gradient(140deg,#e9edff,#9a7bff)"></div><div class="anim-mcard__body"><b>Koay Silver</b><small>“Launch day, minus the team.”</small></div></div>
+            <div class="anim-mcard"><div class="anim-mcard__top" style="--mg:linear-gradient(140deg,#fdf3d8,#f0a860)"></div><div class="anim-mcard__body"><b>Breathe</b><small>“Ask instead of discount.”</small></div></div>
+            <div class="anim-mcard"><div class="anim-mcard__top" style="--mg:linear-gradient(140deg,#e7f7d0,#8fbf43)"></div><div class="anim-mcard__body"><b>Nora ElBatran</b><small>“One nudge, then quiet.”</small></div></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="strip">
+      <div>
+        <div class="anim__head"><span class="anim__num">02</span><div><h2>Logo conveyor</h2><p class="anim__src">.slider-track · inline script, home</p></div></div>
+        <p class="anim__desc">The client-logo strip under the hero. Same cloning idea, faster and dumber: <code>0.75px</code> per frame, wrap at <code>slides × width</code>, no drag. The reference runs it on every frame from load.</p>
+        <div class="anim__spec">
+          <div><b>Speed</b><span>0.75 px / frame</span></div>
+          <div><b>Wrap</b><span>position ≤ −(count × width) → 0</span></div>
+          <div><b>Clone</b><span>each slide once, on DOM ready</span></div>
+          <div><b>Pause</b><span>none</span></div>
+        </div>
+        <div class="anim__foot"><span class="anim__tag">requestAnimationFrame</span><span class="anim__tag">translateX</span></div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-strip" data-anim-strip aria-hidden="true">
+          <div class="anim-strip__track" data-anim-strip-track>
+            <span class="anim-logo">Koay Silver</span><span class="anim-logo">Peach &amp; Mint</span><span class="anim-logo">Smarty Snacks</span><span class="anim-logo">Breathe</span><span class="anim-logo">Nite Mode</span><span class="anim-logo">Zee</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="header">
+      <div>
+        <div class="anim__head"><span class="anim__num">03</span><div><h2>Header retracts on scroll down</h2><p class="anim__src">.topmenu-off · stickyHeader</p></div></div>
+        <p class="anim__desc">Past <code>110px</code> while scrolling down, the utility bar gets <code>margin-top: -44px</code>; scrolling up brings it back. It only ever fires outside the open menu, and the header itself stays fixed. That is the entire “hidey header” — no transforms, no spring.</p>
+        <div class="anim__spec">
+          <div><b>Trigger</b><span>scrollY ≥ 110 and Δ &gt; 0</span></div>
+          <div><b>Transition</b><span>all 0.3s ease</span></div>
+          <div><b>Offset</b><span>margin-top: −44px</span></div>
+          <div><b>Guard</b><span>skip while body.menu-opened</span></div>
+        </div>
+        <div class="anim__foot"><span class="anim__tag">scroll listener</span><span class="anim__tag">class toggle</span></div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-head" data-anim-head>
+          <div class="anim-head__bar"><b style="font-size:.74rem">Utility bar · log in · help</b><span class="chip" style="font-size:.6rem">header</span></div>
+          <div class="anim-head__body" data-anim-scroll>
+            <p>Scroll this panel ↓</p>
+            <p style="height:160px"></p>
+            <p>Past 110px the utility bar retracts.</p>
+            <p style="height:160px"></p>
+            <p>Scroll up and it returns.</p>
+            <p style="height:120px"></p>
+          </div>
+        </div>
+        <p class="anim-note">Real trigger is page scroll; here it is scoped to the panel.</p>
+      </div>
+    </article>
+
+    <article class="anim" id="mega">
+      <div>
+        <div class="anim__head"><span class="anim__num">04</span><div><h2>Mega-menu slide</h2><p class="anim__src">.submeniu-item</p></div></div>
+        <p class="anim__desc">The panel fades and slides in from <code>translateX(-16px)</code> on a plain <code>all 0.3s ease</code>; the close is the reverse of the same transition. Opacity and visibility are paired so it is not focusable while shut.</p>
+        <div class="anim__spec">
+          <div><b>Transition</b><span>all 0.3s ease</span></div>
+          <div><b>From</b><span>opacity 0 · visibility hidden · translateX(−16px)</span></div>
+          <div><b>To</b><span>opacity 1 · visible · translateX(0)</span></div>
+        </div>
+      </div>
+      <div class="anim__stage anim-mega" data-anim-mega>
+        <button class="anim-mega__trigger" type="button" data-anim-mega-btn aria-expanded="false" aria-controls="anim-mega-panel">Features</button>
+        <div class="anim-mega__panel" id="anim-mega-panel" data-anim-mega-panel>
+          <b style="font-family:var(--font-display);font-size:.9rem">Campaigns</b>
+          <p style="font-size:.78rem;color:var(--ink-soft);margin-top:4px">Email, WhatsApp and SMS, from one prompt.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="tabs">
+      <div>
+        <div class="anim__head"><span class="anim__num">05</span><div><h2>Feature tab swap</h2><p class="anim__src">.hf-item / .hf-content</p></div></div>
+        <p class="anim__desc">The reference does <em>not</em> crossfade the image. Panels are <code>display:none</code> and swap instantly; only the row background (<code>0.2s ease</code>) and the text block (<code>max-height</code> + opacity, <code>0.3s ease</code>) animate. The plus flips to a minus by swapping text content.</p>
+        <div class="anim__spec">
+          <div><b>Row</b><span>background 0.2s ease</span></div>
+          <div><b>Content</b><span>max-height 0.3s ease · opacity 0.3s ease</span></div>
+          <div><b>Panel</b><span>display none → block, instant</span></div>
+          <div><b>Marker</b><span>content “+” → “−”</span></div>
+        </div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-tabs">
+          <div class="anim-tabs__rail">
+            <button class="anim-tab is-active" type="button">AI email builder</button>
+            <button class="anim-tab" type="button">Brand assets</button>
+            <button class="anim-tab" type="button">Reviews</button>
+          </div>
+          <div class="anim-tabs__content">
+            <div class="anim-tabs__pane is-active"></div>
+            <div class="anim-tabs__pane" style="background:linear-gradient(140deg,#c8ff3d,#16a34a)"></div>
+            <div class="anim-tabs__pane" style="background:linear-gradient(140deg,#ffe3f6,#b3146e)"></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="accordion">
+      <div>
+        <div class="anim__head"><span class="anim__num">06</span><div><h2>Accordion by measured height</h2><p class="anim__src">.faq-accordion-title · accordion.js</p></div></div>
+        <p class="anim__desc">The real one sets <code>maxHeight = scrollHeight + "px"</code> inline and clears it to <code>null</code> on the next click. No <code>grid-template-rows</code>, no library. Transition is <code>max-height 0.3s ease-out</code> and the toggle is a class on the parent.</p>
+        <div class="anim__spec">
+          <div><b>Open</b><span>el.maxHeight = el.scrollHeight + "px"</span></div>
+          <div><b>Close</b><span>el.maxHeight = null</span></div>
+          <div><b>Transition</b><span>max-height 0.3s ease-out</span></div>
+        </div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-acc" data-anim-acc>
+          <div class="anim-acc__item"><button class="anim-acc__btn" type="button" aria-expanded="false">What does it cost?<span>+</span></button><div class="anim-acc__content"><p>Starter is $50 a month. Billed in USD.</p></div></div>
+          <div class="anim-acc__item"><button class="anim-acc__btn" type="button" aria-expanded="false">Can I cancel?<span>+</span></button><div class="anim-acc__content"><p>Any time, from the billing screen.</p></div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="video">
+      <div>
+        <div class="anim__head"><span class="anim__num">07</span><div><h2>Video card controls</h2><p class="anim__src">.custom-video-editor · .cve-*</p></div></div>
+        <p class="anim__desc">Play and stop controls sit at <code>top/right: 20px</code>, <code>32px</code> round, at 20% black with a <code>5px</code> backdrop blur. Hover turns them white over <code>0.3s</code>; clicking swaps play for stop, hides the poster and pauses the marquee. Other cards pause when one plays.</p>
+        <div class="anim__spec">
+          <div><b>Control</b><span>transition: all 0.3s ease</span></div>
+          <div><b>Playing</b><span>poster display:none · play opacity 0</span></div>
+          <div><b>Cursor</b><span>pointer</span></div>
+        </div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-video" data-anim-video role="button" tabindex="0" aria-label="Play video">
+          <div class="anim-video__poster"></div>
+          <div class="anim-video__scan"></div>
+          <div class="anim-video__overlay"></div>
+          <span class="anim-video__play" aria-hidden="true">▶</span>
+          <span class="anim-video__stop" aria-hidden="true">❚❚</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="toggle">
+      <div>
+        <div class="anim__head"><span class="anim__num">08</span><div><h2>Billing period toggle</h2><p class="anim__src">.plans · pricing</p></div></div>
+        <p class="anim__desc">A two-state pressed toggle; the price string is rewritten in place, no count-up and no tween. Rebuilt with the same pressed-state semantics.</p>
+        <div class="anim__spec">
+          <div><b>State</b><span>aria-pressed, one active</span></div>
+          <div><b>Price</b><span>text swap</span></div>
+          <div><b>Motion</b><span>background 0.15s</span></div>
+        </div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-price">
+          <div class="anim-price__switch" role="group" aria-label="Billing period">
+            <button type="button" aria-pressed="true" data-anim-bill="monthly">Monthly</button>
+            <button type="button" aria-pressed="false" data-anim-bill="annual">Annual</button>
+          </div>
+          <p class="anim-price__out" data-anim-price>$150<span style="font-size:.4em">/mo</span></p>
+          <p class="anim-note">Annual saves 17%.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="anim" id="deck">
+      <div>
+        <div class="anim__head"><span class="anim__num">09</span><div><h2>Stacked sticky cards</h2><p class="anim__src">.number-bb · number-block</p></div></div>
+        <p class="anim__desc">The numbers block is a sticky deck, not a scroll animation. Every card is <code>position: sticky</code> with its own top (160 → 200 → 230 → 230), alternating negative margins, a soft upward shadow and rotations of <code>−2.55°</code>, <code>0°</code>, <code>4.5°</code>, <code>0°</code>. Scrolling pushes each card up until it locks, so they fan into a pile while the heading stays pinned at <code>top: 160px</code>.</p>
+        <div class="anim__spec">
+          <div><b>Position</b><span>sticky, top 160/200/230/230</span></div>
+          <div><b>Rotation</b><span>−2.55° / 0 / 4.5° / 0</span></div>
+          <div><b>Offset</b><span>margin-left 50/0/0/80 · margin-top 80</span></div>
+          <div><b>Shadow</b><span>0 −7px 28.9px rgb(0 0 0 / .15)</span></div>
+          <div><b>Heading</b><span>sticky top 160</span></div>
+        </div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-deck" tabindex="0" aria-label="Scroll to stack the cards">
+          <div class="anim-deck__card"><b>9M+</b><small>Emails sent</small></div>
+          <div class="anim-deck__card"><b>30%+</b><small>Open rate</small></div>
+          <div class="anim-deck__card"><b>1,000+</b><small>Brands</small></div>
+          <div class="anim-deck__card"><b>5.0/5</b><small>Shopify rating</small></div>
+        </div>
+        <p class="anim-note">Scroll the panel. Cards stack, they don’t fade.</p>
+      </div>
+    </article>
+
+    <article class="anim" id="cardhover">
+      <div>
+        <div class="anim__head"><span class="anim__num">10</span><div><h2>Card hover flip and cover</h2><p class="anim__src">.testimonial:hover · .c-template-card__cover</p></div></div>
+        <p class="anim__desc">Two different card hovers in the reference. Testimonial cards invert from near-black <code>#1a1c1b</code> to cream <code>#f7f6f4</code> with the copy and byline going dark, all on <code>all 0.3s ease</code>. Template cards instead fade a bordered cover panel of <code>rgba(255,255,255,.8)</code> over the artwork on <code>opacity 0.3s</code>.</p>
+        <div class="anim__spec">
+          <div><b>Surface</b><span>#1a1c1b → #f7f6f4</span></div>
+          <div><b>Type</b><span>#fff → #131313 · tag #bbbdbc → #626464</span></div>
+          <div><b>Cover</b><span>opacity 0.3s · rgba(255,255,255,.8) · 2px border</span></div>
+          <div><b>Transition</b><span>all 0.3s ease</span></div>
+        </div>
+      </div>
+      <div class="anim__stage">
+        <div class="anim-cards">
+          <button class="anim-card" type="button"><p>“Even the email designs are handled.”</p><footer>Full Slang</footer><span class="anim-cover">Hover</span></button>
+          <button class="anim-card" type="button"><p>“On-brand, every time.”</p><footer>Peach &amp; Mint</footer><span class="anim-cover">Hover</span></button>
+        </div>
+        <p class="anim-note">Hover either card.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="yk-band">
+    <div class="container">
+      <div class="yk-band__inner">
+        <h2>Take the mechanic, not the skin.</h2>
+        <p>The extracted values live in <code>_ref/ANIMATIONS.md</code> and in <code>js/kit.js</code>.</p>
+        <div class="btn-group">
+          <a class="btn btn--ink" href="/index.html">Back to the library</a>
+          <a class="btn btn--ghost" href="/demo-landing.html">See them assembled</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="yk-footer" id="newsletter">
+  <div class="container">
+    <div class="yk-footer__top">
+      <div>
+        <a class="yk-footer__brand" href="#top" aria-label="Yozo home">
+          <span class="yk-brand__mark" aria-hidden="true">Y</span>
+          <span class="yk-brand__word">yozo</span>
+        </a>
+        <p class="yk-footer__pitch">The AI marketing agent for Shopify. Email, WhatsApp, SMS, popups, reviews and 24/7 chat support — one inbox.</p>
+
+        <div class="yk-newsletter" data-newsletter>
+          <p>Teardowns, email teardowns and the occasional spicy take. Twice a month, never more.</p>
+          <form data-newsletter-form>
+            <label class="visually-hidden" for="nl-email">Work email</label>
+            <input type="email" id="nl-email" name="email" placeholder="you@store.com" required autocomplete="email">
+            <button class="btn" type="submit">Join</button>
+          </form>
+          <p class="yk-newsletter__note">By joining you agree to the privacy policy. Unsubscribe in one click.</p>
+          <p class="yk-newsletter__ok" role="status">You're in — check your inbox for a welcome note.</p>
+        </div>
+      </div>
+
+      <nav class="yk-footer__cols" aria-label="Footer">
+        <div>
+          <h3>Product</h3>
+          <ul>
+            <li><a href="/features/campaigns.html">Email campaigns</a></li>
+            <li><a href="/features/index.html#retain">Automated flows</a></li>
+            <li><a href="/features/index.html#support">Zena &amp; inbox</a></li>
+            <li><a href="/features/index.html#acquire">Popups &amp; forms</a></li>
+            <li><a href="/features/index.html#measure">Reviews</a></li>
+            <li><a href="/features/index.html#measure">Reporting</a></li>
+            <li><a href="/demo-landing.html#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Channels</h3>
+          <ul>
+            <li><a href="/features/campaigns.html">WhatsApp</a></li>
+            <li><a href="/features/campaigns.html">SMS fallback</a></li>
+            <li><a href="/integrations/">Instagram</a></li>
+            <li><a href="/integrations/">Messenger</a></li>
+            <li><a href="/integrations/">Email</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Compare</h3>
+          <ul>
+            <li><a href="/demo-landing.html#comparison">vs. Klaviyo</a></li>
+            <li><a href="/demo-landing.html#comparison">vs. Mailchimp</a></li>
+            <li><a href="/demo-landing.html#comparison">vs. Omnisend</a></li>
+            <li><a href="/demo-landing.html#comparison">All comparisons</a></li>
+            <li><a href="/demo-landing.html#pricing">All pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Partners</h3>
+          <ul>
+            <li><a href="https://yozo.ai/">Agency partners</a></li>
+            <li><a href="https://yozo.ai/">Affiliates</a></li>
+            <li><a href="https://yozo.ai/">Partner portal</a></li>
+            <li><a href="https://yozo.ai/">Hire an expert</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="https://yozo.ai/#pricing">About Yozo</a></li>
+            <li><a href="https://apps.shopify.com/yozo-ai-catalog">Shopify listing</a></li>
+            <li><a href="/stories/">Customer stories</a></li>
+            <li><a href="/reviews/">Reviews</a></li>
+            <li><a href="/index.html">Pattern library</a></li>
+            <li><a href="/animations/">Animation lab</a></li>
+            <li><a href="https://yozo.ai/terms-of-service">Terms</a></li>
+            <li><a href="/demo-landing.html#support">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="yk-askai">
+      <p><svg width="16" height="16" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M5.3 4.3c.3-.9 1.5-.9 1.8 0l1.1 2.9c.1.3.3.5.6.6l2.9 1.1c.9.3.9 1.6 0 1.9l-2.9 1.1a1 1 0 0 0-.6.6l-1.1 2.9c-.3.9-1.5.9-1.8 0l-1.1-2.9a1 1 0 0 0-.6-.6L.7 10.8c-.9-.3-.9-1.6 0-1.9l2.9-1.1c.3-.1.5-.3.6-.6l1.1-2.9ZM11.6.5c.2-.6 1.1-.6 1.3 0l.6 1.6c.1.2.2.3.4.4l1.6.6c.6.2.6 1.1 0 1.3l-1.6.6c-.2.1-.3.2-.4.4l-.6 1.6c-.2.6-1.1.6-1.3 0l-.6-1.6a.8.8 0 0 0-.4-.4L9 .4c-.6-.2-.6-1.1 0-1.3l1.6-.6c.2-.1.3-.2.4-.4L11.6.5Z" transform="translate(0 1)"/></svg> Ask AI about Yozo</p>
+      <ul>
+        <li><a href="/demo-landing.html#start" aria-label="Ask ChatGPT"><svg width="15" height="15" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1a8 8 0 1 0 0 16A8 8 0 0 0 9 1Zm.7 3.4a1 1 0 1 1-1.4 1.4 1 1 0 0 1 1.4-1.4ZM6 7.2h2.3v6H6v-6Zm4 0h2.1v.8c.4-.6 1-.9 1.8-.9 1.4 0 2.1.9 2.1 2.4v3.7h-2.3v-3.2c0-.8-.3-1.2-.9-1.2s-1.1.5-1.1 1.3v3.1H10v-6Z"/></svg></a></li>
+        <li><a href="/demo-landing.html#start" aria-label="Ask Claude"><svg width="15" height="15" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.5c.5 3.6 3.3 6.4 6.9 6.9-3.6.5-6.4 3.3-6.9 6.9-.5-3.6-3.3-6.4-6.9-6.9 3.6-.5 6.4-3.3 6.9-6.9Z"/></svg></a></li>
+        <li><a href="/demo-landing.html#start" aria-label="Ask Gemini"><svg width="15" height="15" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 0c1 5 4 8 9 9-5 1-8 4-9 9-1-5-4-8-9-9 5-1 8-4 9-9Z"/></svg></a></li>
+        <li><a href="/demo-landing.html#start" aria-label="Ask Perplexity"><svg width="15" height="15" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 5h14M9 1v16M2 5v9l7 3 7-3V5"/><path d="m2 5 7 6 7-6"/></svg></a></li>
+      </ul>
+    </div>
+
+
+    <div class="yk-footer__bottom">
+      <ul class="yk-footer__legal">
+        <li>© Yozo 2026 · YOZO AI TECH – FZCO, New Cairo, Egypt</li>
+        <li><a href="/demo-landing.html#start">Status</a></li>
+        <li><a href="https://yozo.ai/privacy-policy">Privacy</a></li>
+        <li><a href="https://yozo.ai/terms-of-service">Terms</a></li>
+        <li><a href="https://yozo.ai/terms-of-service">DPA</a></li>
+        <li><a href="https://yozo.ai/privacy-policy">Cookies</a></li>
+        
+      </ul>
+      <ul class="yk-social">
+        <li><a href="/demo-landing.html#start" aria-label="Yozo on X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 10.8 19 4.3h-1.3l-4.9 5.6-3.9-5.6H4.5l5.9 8.5L4.5 19.7h1.3l5.1-5.9 4.1 5.9h4.5l-6.1-8.9Zm-1.8 2.1-.6-.9-4.7-6.7H8.3l3.8 5.4.6.9 5 7.1h-1.7l-4.4-5.8Z"/></svg></a></li>
+        <li><a href="/demo-landing.html#start" aria-label="Yozo on LinkedIn"><svg width="14" height="14" viewBox="0 0 17 18" fill="currentColor" aria-hidden="true"><path d="M17 17.4h-3.4v-5.4c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8v5.5H6.3V6.4h3.3v1.5c.5-.8 1.6-1.8 3.2-1.8 3.5 0 4.1 2.3 4.1 5.2v6.1ZM2.5 4.9a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm1.7 12.5H.8V6.4h3.4v11Z"/></svg></a></li>
+        <li><a href="/demo-landing.html#start" aria-label="Yozo on Instagram"><svg width="14" height="14" viewBox="0 0 24 25" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="4.2" width="17" height="17" rx="4.5"/><circle cx="12" cy="12.9" r="4"/><circle cx="16.9" cy="8.1" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+        <li><a href="/demo-landing.html#start" aria-label="Yozo on YouTube"><svg width="16" height="12" viewBox="0 0 19 15" fill="currentColor" aria-hidden="true"><path d="M18.4 3c-.2-.8-.8-1.4-1.6-1.6C15.2 1 9.4 1 9.4 1S3.5 1 2 1.4c-.8.2-1.4.8-1.6 1.6C0 4.5 0 7.5 0 7.5s0 3 .4 4.5c.2.8.8 1.4 1.6 1.6 1.5.4 7.4.4 7.4.4s5.8 0 7.4-.4c.8-.2 1.4-.8 1.6-1.6.4-1.5.4-4.5.4-4.5s0-3-.4-4.5ZM7.5 10.4V4.6l4.9 2.9-4.9 2.9Z"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<a class="yk-totop" href="#top" data-totop aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<script src="/js/kit.js" defer></script>
+</body>
+</html>

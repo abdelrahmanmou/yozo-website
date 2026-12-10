@@ -1,0 +1,11 @@
+{
+  "name": "yozo-landing-kit",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Omnisend public UI patterns, rebuilt for Yozo landing pages",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "python3 -m http.server 4173",
+    "test": "node _ref/test.mjs"
+  }
+}

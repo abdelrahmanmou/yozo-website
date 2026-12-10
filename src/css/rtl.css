@@ -1,0 +1,246 @@
+/* ==========================================================================
+   Yozo Saudi Arabic RTL Layer (loaded only on /ar/ pages after clean.css)
+   Preserves exact Yozo palette (#101116, #F6F3EF, #E0FF26) & layout rhythm
+   while adapting typography, spacing, directional icons and motion for RTL.
+   ========================================================================== */
+
+html[dir="rtl"] body.yk-clean {
+  --font-display: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-label: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  font-family: var(--font-body);
+  line-height: 1.65;
+}
+
+/* Arabic script breaks ligatures if letter-spacing != 0 or uppercase is forced */
+html[dir="rtl"] .yk-clean h1,
+html[dir="rtl"] .yk-clean h2,
+html[dir="rtl"] .yk-clean h3,
+html[dir="rtl"] .yk-clean h4,
+html[dir="rtl"] .yk-clean p,
+html[dir="rtl"] .yk-clean a,
+html[dir="rtl"] .yk-clean button,
+html[dir="rtl"] .yk-clean span,
+html[dir="rtl"] .yk-clean small,
+html[dir="rtl"] .yk-clean li,
+html[dir="rtl"] .yk-clean .eyebrow,
+html[dir="rtl"] .yk-clean .cl-eyebrow,
+html[dir="rtl"] .yk-clean .cl-promo__kicker,
+html[dir="rtl"] .yk-clean .cl-card__label,
+html[dir="rtl"] .yk-clean .cl-hero__big,
+html[dir="rtl"] .yk-clean .cl-hero__soft,
+html[dir="rtl"] .yk-clean .cl-heroA__try span,
+html[dir="rtl"] .yk-clean .cl-heroA__stat span,
+html[dir="rtl"] .yk-clean .yk-mega__col-title,
+html[dir="rtl"] .yk-clean .yk-footer h3,
+html[dir="rtl"] .yk-clean .yk-footer__legal {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+html[dir="rtl"] .yk-clean h1,
+html[dir="rtl"] .yk-clean .cl-hero h1 {
+  line-height: 1.18;
+}
+html[dir="rtl"] .yk-clean .cl-heroA h1 {
+  font-size: clamp(2.15rem, 1.35rem + 3.4vw, 4.35rem);
+  max-width: 18ch;
+  margin-inline: auto;
+}
+html[dir="rtl"] .yk-clean .cl-hero__soft {
+  font-weight: 500;
+  margin-top: 6px;
+}
+html[dir="rtl"] .yk-clean h2,
+html[dir="rtl"] .yk-clean .cl-head h2 {
+  line-height: 1.24;
+}
+html[dir="rtl"] .yk-clean .cl-hero__lede {
+  max-width: 48ch;
+  line-height: 1.65;
+}
+
+/* Numeric counters keep crisp Latin numeral alignment */
+html[dir="rtl"] .cl-card__num,
+html[dir="rtl"] .cl-heroA__stat b,
+html[dir="rtl"] .cl-promo__stat,
+html[dir="rtl"] .yk-proof-stats b,
+html[dir="rtl"] .yk-int-hero__stats b,
+html[dir="rtl"] .yk-results b,
+html[dir="rtl"] .cl-revscore__big b,
+html[dir="rtl"] .cl-chapter__n,
+html[dir="rtl"] .cl-pain__num,
+html[dir="rtl"] .cl-onboard__n,
+html[dir="rtl"] .yk-404__num {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+html[dir="rtl"] .cl-promo__stat {
+  font-size: clamp(3.2rem, 2.2rem + 4.4vw, 5.8rem);
+  line-height: 1.05;
+}
+html[dir="rtl"] .cl-promo__stat small {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+/* Header, utility & drawer RTL mirroring */
+html[dir="rtl"] .yk-utility__group a svg,
+html[dir="rtl"] .cl-btn svg,
+html[dir="rtl"] .btn__arrow svg,
+html[dir="rtl"] .yk-closer__circle svg,
+html[dir="rtl"] .yk-drawer__nav button svg,
+html[dir="rtl"] .yk-drawer__back svg,
+html[dir="rtl"] .yk-railnav button svg,
+html[dir="rtl"] .cl-lib__arrow {
+  transform: scaleX(-1);
+}
+html[dir="rtl"] .cl-btn:hover svg {
+  transform: scaleX(-1) translateX(3px);
+}
+html[dir="rtl"] .yk-closer__link:hover .yk-closer__circle svg {
+  transform: scaleX(-1) translateX(4px);
+}
+html[dir="rtl"] .yk-tilecard__arrow {
+  transform: scaleX(-1);
+}
+
+/* Mobile drawer nested pane slides from opposite direction in RTL */
+html[dir="rtl"] .yk-drawer.is-nested .yk-drawer__panes {
+  transform: translateX(100%);
+}
+
+/* Hero A prompt & corner stats in RTL */
+html[dir="rtl"] .cl-heroA__prompt {
+  padding: 12px 22px 12px 12px;
+}
+html[dir="rtl"] .cl-heroA__stat--left {
+  left: auto;
+  right: max(24px, calc((100vw - var(--max, 1200px)) / 2));
+  text-align: right;
+}
+html[dir="rtl"] .cl-heroA__stat--right {
+  right: auto;
+  left: max(24px, calc((100vw - var(--max, 1200px)) / 2));
+  text-align: left;
+}
+html[dir="rtl"] .cl-heroA__cta-sub {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+/* Channel hub keeps geometric coordinates LTR while pills render RTL text */
+html[dir="rtl"] .cl-hub {
+  direction: ltr;
+}
+html[dir="rtl"] .cl-hub__pill {
+  direction: rtl;
+}
+
+/* Feature tabs RTL border & progress bar origin */
+html[dir="rtl"] .yk-clean .yk-feat__rail {
+  border-right: 0;
+  border-left: 1px solid rgb(16 17 22 / 0.06);
+}
+html[dir="rtl"] .yk-clean .yk-feat__tab {
+  text-align: right;
+}
+html[dir="rtl"] .yk-clean .yk-feat__progress i {
+  transform-origin: right;
+}
+
+/* Real-app mockups (.ya) readable in RTL */
+html[dir="rtl"] .ya {
+  direction: rtl;
+  font-family: var(--font-body);
+}
+html[dir="rtl"] .ya__rail {
+  border-right: 0;
+  border-left: 1px solid var(--ya-line);
+}
+html[dir="rtl"] .ya-chat {
+  border-right: 0;
+  border-left: 1px solid var(--ya-line);
+}
+html[dir="rtl"] .ya-list {
+  border-right: 0;
+  border-left: 1px solid var(--ya-line);
+}
+html[dir="rtl"] .ya-rev__side {
+  border-left: 0;
+  border-right: 1px solid var(--ya-line);
+}
+html[dir="rtl"] .ya-askbar__go {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Marquee runs smoothly in LTR viewport with RTL cards */
+html[dir="rtl"] .yk-marquee__viewport {
+  direction: ltr;
+}
+html[dir="rtl"] .yk-marquee__card {
+  direction: rtl;
+}
+
+/* Arc row keeps symmetrical visual lift */
+html[dir="rtl"] .yk-arc__row {
+  direction: ltr;
+}
+
+/* FAQ & accordion */
+html[dir="rtl"] .yk-faq__btn {
+  text-align: right;
+}
+
+/* Breadcrumbs, tables, and back-to-top */
+html[dir="rtl"] .yk-matrix th,
+html[dir="rtl"] .yk-matrix td {
+  text-align: right;
+}
+html[dir="rtl"] .yk-matrix thead th:not(:first-child),
+html[dir="rtl"] .yk-matrix tbody td {
+  text-align: center;
+}
+html[dir="rtl"] .yk-totop {
+  right: auto;
+  left: 20px;
+}
+
+/* Breadcrumb separator flip */
+html[dir="rtl"] .yk-crumbs li + li::before {
+  transform: scaleX(-1);
+  display: inline-block;
+}
+
+/* Integrations card & dialog */
+html[dir="rtl"] .yk-int-card {
+  text-align: right;
+}
+html[dir="rtl"] .cl-lib__body {
+  text-align: right;
+}
+html[dir="rtl"] .yk-tilecard {
+  text-align: right;
+}
+html[dir="rtl"] .yk-story-card {
+  text-align: right;
+}
+html[dir="rtl"] .yk-result {
+  text-align: right;
+}
+
+/* Support mini cards */
+html[dir="rtl"] .yk-mini {
+  text-align: right;
+}
+
+/* Responsive hero A prompt on narrow screens */
+@media (max-width: 680px) {
+  html[dir="rtl"] .cl-heroA__prompt {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البحث | يوزو</title>
+<meta name="description" content="ابحث في مميزات يوزو، القوالب، المنصات، وقصص العملاء.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="/ar/search/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/kit.css">
+<link rel="stylesheet" href="/css/clean.css">
+<link rel="stylesheet" href="/css/rtl.css">
+</head>
+<body id="top" class="yk-clean cl-page">
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<div class="yk-progress" data-progress aria-hidden="true"><i></i></div>
+
+{{CHROME}}
+
+<main id="main">
+  <div class="container">
+    <nav class="yk-crumbs" aria-label="مسار التصفح">
+      <ol><li><a href="/ar/">الرئيسية</a></li><li aria-current="page">البحث</li></ol>
+    </nav>
+  </div>
+
+  <header class="yk-srch-hero">
+    <div class="container">
+      <span class="eyebrow">البحث</span>
+      <h1 id="srch-title" data-srch-title style="margin-top:10px">وش تدوّر عليه في يوزو؟</h1>
+      <form class="yk-srch-form" action="/ar/search/" method="get" role="search" data-srch-form data-search-index="/ar/search-index.json">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" stroke="currentColor" stroke-width="1.7"/><path d="m10.6 10.6 3.6 3.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <label class="visually-hidden" for="srch-q">ابحث</label>
+        <input id="srch-q" type="search" name="q" placeholder="جرّب «سلة» أو «السلات المتروكة» أو «واتساب»" data-srch-input autocomplete="off">
+        <button class="btn btn--sm" type="submit">بحث</button>
+      </form>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="yk-srch-tabs" role="group" aria-label="تصفية النتائج حسب النوع" data-srch-tabs>
+      <button type="button" data-type="all" aria-pressed="true">الكل <b data-c-all>0</b></button>
+      <button type="button" data-type="feature" aria-pressed="false">المميزات <b data-c-feature>0</b></button>
+      <button type="button" data-type="template" aria-pressed="false">القوالب <b data-c-template>0</b></button>
+      <button type="button" data-type="integration" aria-pressed="false">المنصات <b data-c-integration>0</b></button>
+      <button type="button" data-type="story" aria-pressed="false">قصص العملاء <b data-c-story>0</b></button>
+      <button type="button" data-type="page" aria-pressed="false">الصفحات <b data-c-page>0</b></button>
+    </div>
+
+    <p class="yk-srch-meta" data-srch-meta role="status"><span>الأكثر بحثًا الآن</span></p>
+    <div class="yk-results" data-results role="list"></div>
+
+    <div class="yk-srch-empty" data-srch-empty role="status">
+      <b>لا توجد نتائج عن «<span data-empty-q></span>»</b>
+      <p>جرّب كلمة أقصر أو وحدة من هذي الاقتراحات.</p>
+      <div class="yk-srch-suggest">
+        <button type="button" data-suggest="سلة">سلة</button>
+        <button type="button" data-suggest="السلة">السلة المتروكة</button>
+        <button type="button" data-suggest="واتساب">واتساب</button>
+        <button type="button" data-suggest="زينة">زينة</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="yk-band">
+    <div class="container">
+      <div class="yk-band__inner">
+        <h2>ما لقيت اللي تبحث عنه؟</h2>
+        <p>تواصل مع فريق يوزو — يرد عليك شخص حقيقي.</p>
+        <div class="btn-group">
+          <a class="btn btn--ink" href="/ar/#start" data-demo-open>احجز عرض مجاني</a>
+          <a class="btn btn--ghost" href="/ar/features/index.html">تصفّح كل المميزات</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{FOOTER}}
+<script src="/js/kit.js" defer></script>
+</body>
+</html>
