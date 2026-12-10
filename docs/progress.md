@@ -1,6 +1,6 @@
 # 19 · Scroll progress + back to top
 
-**Source pattern:** omnisend.com — Reading-position affordance
+**Section:** Reading-position affordance
 **File:** `components/progress.html`
 **Modifiers:** scroll-linked, back to top, throttled
 

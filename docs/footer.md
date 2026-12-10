@@ -1,6 +1,6 @@
 # 18 · Footer with newsletter
 
-**Source pattern:** omnisend.com — Global footer
+**Section:** Global footer
 **File:** `components/footer.html`
 **Modifiers:** newsletter, 5 columns, ask-AI, legal
 

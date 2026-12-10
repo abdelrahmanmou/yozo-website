@@ -1,6 +1,5 @@
 # Archetype — Feature detail
 
-**Source:** omnisend.com/features/campaigns/ (breadcrumbs, alternating sections, FAQ, related)
 **Route:** /features/campaigns.html · **File:** src/pages/feature-detail.html
 
 ## Job

@@ -1,6 +1,6 @@
 # 17 · Giant closer
 
-**Source pattern:** omnisend.com — “Start free today” block
+**Section:** “Start free today” block
 **File:** `components/closer.html`
 **Modifiers:** display type, arrow circle
 

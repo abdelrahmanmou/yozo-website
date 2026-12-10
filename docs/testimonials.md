@@ -1,6 +1,6 @@
 # 10 · Testimonial / video rail
 
-**Source pattern:** omnisend.com — “Trusted, tested, talked about” slider
+**Section:** “Trusted, tested, talked about” slider
 **File:** `components/testimonials.html`
 **Modifiers:** drag, snap, arrows, dots, video cards
 

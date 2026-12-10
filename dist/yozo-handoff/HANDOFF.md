@@ -30,7 +30,6 @@ node build.mjs
 | English Route | Saudi Arabic RTL Route | Purpose |
 |---|---|---|
 | `/` (`index.html`) | `/ar/` (`ar/index.html`) | Main Landing (Hero A · prompt-first) |
-| `/features/` | `/ar/features/` | Features hub (25 features, 8 categories, filter bar, job matrix, FAQ) |
 | `/features/campaigns.html` | `/ar/features/campaigns.html` | Email campaigns deep dive + animated app copies |
 | `/integrations/` | `/ar/integrations/` | 13 verified stores, channels & built-in tools + search/filter/modal + Zid waitlist form |
 | `/templates/` | `/ar/templates/` | 19 real Yozo library templates (12 campaigns + 7 automated flows) |
@@ -94,7 +93,7 @@ All raw `[NEEDS DATA]` tags were stripped from the rendered HTML so nothing unfi
 
 ## 5. Phase 2 Backlog (Dedicated SEO Pages Referenced in Saudi Doc)
 
-The original Saudi content brief referenced additional dedicated SEO landing pages that do not exist yet. Instead of shipping dead links, all navigation and footer links currently route cleanly to existing live pages/sections (`/ar/integrations/`, `/ar/features/#flows`, `/ar/features/#retain`, `/ar/features/#support`, `/ar/#migration`, `/ar/#start`).
+The original Saudi content brief referenced additional dedicated SEO landing pages that do not exist yet. Instead of shipping dead links, all navigation and footer links currently route cleanly to existing live pages/sections (`/ar/integrations/`, `/ar/#campaigns`, `/ar/features/campaigns.html`, `/ar/#migration`, `/ar/#start`).
 
 Build these in Phase 2 when SEO copy is finalized:
 - `/ar/salla.html`, `/ar/shopify.html`, `/ar/woocommerce.html`, `/ar/zid.html`

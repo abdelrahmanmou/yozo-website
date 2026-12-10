@@ -1,6 +1,6 @@
 # 14 · Integration arc
 
-**Source pattern:** omnisend.com — 335+ integrations cluster
+**Section:** 335+ integrations cluster
 **File:** `components/arc.html`
 **Modifiers:** size hierarchy, hover lift, dark field
 

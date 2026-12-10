@@ -2,7 +2,7 @@
   "name": "yozo-landing-kit",
   "private": true,
   "version": "1.0.0",
-  "description": "Omnisend public UI patterns, rebuilt for Yozo landing pages",
+  "description": "Yozo bilingual website (English and Saudi Arabic RTL)",
   "scripts": {
     "build": "node build.mjs",
     "start": "python3 -m http.server 4173",

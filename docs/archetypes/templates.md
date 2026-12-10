@@ -1,6 +1,5 @@
 # Archetype — Template gallery
 
-**Source:** omnisend.com/templates/ (category jump bar, card grid, hover preview)
 **Route:** /templates/ · **File:** src/pages/templates.html
 
 ## Job

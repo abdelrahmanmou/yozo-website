@@ -1,4 +1,4 @@
-# Motion extraction — Omnisend, 1:1
+# Yozo Motion System
 
 Live page: /animations/ · Source values: `_ref/ANIMATIONS.md` · Implementation: `js/kit.js` (`data-anim-*`).
 

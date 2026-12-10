@@ -1,6 +1,6 @@
 # 04 · Platform trust strip
 
-**Source pattern:** omnisend.com — Under-hero platform logos
+**Section:** Under-hero platform logos
 **File:** `components/strip.html`
 **Modifiers:** adjacency, six marks
 

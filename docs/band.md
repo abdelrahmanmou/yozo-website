@@ -1,6 +1,6 @@
 # 12 · Price objection band
 
-**Source pattern:** omnisend.com — “Why pay more for the same emails?”
+**Section:** “Why pay more for the same emails?”
 **File:** `components/band.html`
 **Modifiers:** full-bleed, lime, two CTAs
 

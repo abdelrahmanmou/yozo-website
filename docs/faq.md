@@ -1,6 +1,6 @@
 # 15 · FAQ accordion
 
-**Source pattern:** omnisend.com — Pricing FAQ
+**Section:** Pricing FAQ
 **File:** `components/faq.html`
 **Modifiers:** one open, grid-rows animation, deep links
 

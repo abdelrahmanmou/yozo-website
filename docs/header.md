@@ -1,6 +1,6 @@
 # 02 · Sticky header + mega menu
 
-**Source pattern:** omnisend.com — Primary navigation, all pages
+**Section:** Primary navigation, all pages
 **File:** `components/header.html`
 **Modifiers:** sticky, hover intent, keyboard, mobile panes
 

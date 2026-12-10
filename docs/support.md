@@ -1,6 +1,6 @@
 # 13 · Support proof trio
 
-**Source pattern:** omnisend.com — Award-winning support section
+**Section:** Award-winning support section
 **File:** `components/support.html`
 **Modifiers:** three promises, chat strip
 

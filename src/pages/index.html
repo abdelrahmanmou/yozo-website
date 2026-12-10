@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Section Lab — 20 Omnisend patterns, rebuilt for Yozo</title>
-<meta name="description" content="A local, dependency-free library of every public UI pattern on omnisend.com — animations, sliders, marquees, tabs, accordions — rebuilt in code and re-skinned for Yozo landing pages.">
+<title>The Section Lab — 20 UI patterns for Yozo</title>
+<meta name="description" content="A local, dependency-free library of Yozo UI patterns — animations, sliders, marquees, tabs, accordions — built in vanilla HTML, CSS, and JS.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/lab.css">
 </head>
@@ -18,13 +18,13 @@
   <div class="container">
     <span class="lab-badge lab-badge--live">Internal kit · v1</span>
     <h1>The Section Lab</h1>
-    <p class="lab-hero__lede">Every public UI pattern on omnisend.com — the marquees, the sticky stat stack, the seven-tab feature rail, the accordion, the comparison table — rebuilt from scratch in vanilla HTML, CSS and JS, re-skinned in Yozo's brand and documented so you can lift any block into a real landing page.</p>
+    <p class="lab-hero__lede">Every UI pattern in the Yozo system — the marquees, the sticky stat stack, the seven-tab feature rail, the accordion, the comparison table — rebuilt from scratch in vanilla HTML, CSS and JS, re-skinned in Yozo's brand and documented so you can lift any block into a real landing page.</p>
     <div class="lab-hero__actions">
       <a class="btn" href="#library">Browse all 20 patterns
         <span class="btn__arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
       <a class="btn btn--ghost" href="demo-landing.html">See the assembled page</a>
-      <a class="btn btn--ghost" href="features/index.html">Open the features hub</a>
+      <a class="btn btn--ghost" href="#campaigns">Open the features hub</a>
       <a class="btn btn--ghost" href="animations/index.html">Animation lab (1:1)</a>
     </div>
 
@@ -38,7 +38,7 @@
     <div class="lab-use">
       <div>
         <b><span>1</span> Read the anatomy</b>
-        <p>Each card states where Omnisend uses the pattern, why it converts, and the exact timings and states that make it work.</p>
+        <p>Each card states where the pattern is used, why it converts, and the exact timings and states that make it work.</p>
       </div>
       <div>
         <b><span>2</span> Copy the block</b>
@@ -58,19 +58,19 @@
     <ol>
         {{TOC}}
     </ol>
-    <p class="lab-toc__foot">Numbers follow Omnisend's own page order, top to bottom. Deep-link any card with <code>#id</code>.</p>
+    <p class="lab-toc__foot">Numbers follow the landing page order, top to bottom. Deep-link any card with <code>#id</code>.</p>
   </aside>
 
   <main class="lab-main" id="library">
     <div class="lab-intro" style="background:var(--lime)">
-      <p><b>New: page archetypes.</b> The home page was only one grammar. Four production-shaped pages now cover wayfinding, browsing and long-form proof — <a href="features/index.html"><b>features hub</b></a> (filter bar, grouped tiles, fit matrix, empty state) and a <a href="features/campaigns.html"><b>feature detail</b></a> (breadcrumbs, sticky sub-nav, annotated desktop app frame, related module), an <a href="integrations/index.html"><b>integrations directory</b></a> (search, category and A–Z filters, detail dialog, empty state) a <a href="stories/index.html"><b>stories + reviews wall</b></a> (metric cards, vertical filters, provider sidebars, rating breakdown) a <a href="templates/index.html"><b>template gallery</b></a> (category jump bar, masonry, hover preview, device-toggle lightbox) and <a href="search/index.html"><b>search results</b></a> + <a href="404.html"><b>404</b></a> recovery states.</p>
+      <p><b>New: page archetypes.</b> The home page was only one grammar. Four production-shaped pages now cover wayfinding, browsing and long-form proof — <a href="#campaigns"><b>features hub</b></a> (filter bar, grouped tiles, fit matrix, empty state) and a <a href="features/campaigns.html"><b>feature detail</b></a> (breadcrumbs, sticky sub-nav, annotated desktop app frame, related module), an <a href="integrations/index.html"><b>integrations directory</b></a> (search, category and A–Z filters, detail dialog, empty state) a <a href="stories/index.html"><b>stories + reviews wall</b></a> (metric cards, vertical filters, provider sidebars, rating breakdown) a <a href="templates/index.html"><b>template gallery</b></a> (category jump bar, masonry, hover preview, device-toggle lightbox) and <a href="search/index.html"><b>search results</b></a> + <a href="404.html"><b>404</b></a> recovery states.</p>
     </div>
 
     <div class="lab-intro">
       <p><b>How to read this:</b> every block below is the live component, not a screenshot. The notes are the spec — copy, behaviour, breakpoints, a11y. Green <b>LIVE</b> tags mark interactive stages.</p>
       <ul>
-        <li>Structure and rhythm follow omnisend.com; colour, type and voice are Yozo's.</li>
-        <li>All assets are CSS/SVG/font files in this folder — no CDN, no tracking, no Omnisend code.</li>
+        <li>Structure, rhythm, colour, type, and voice follow Yozo's design system.</li>
+        <li>All assets are local CSS/SVG/font files — no CDN, no external tracking.</li>
         <li>Placeholders (names, figures, logos) are illustrative. Swap before shipping.</li>
       </ul>
     </div>
@@ -79,15 +79,14 @@
 
     <section class="lab-end">
       <h2>Take the whole page, not just the parts.</h2>
-      <p>The assembled demo runs all 18 page patterns in Omnisend's original order, so you can see the narrative working end to end — then cut what you don't need.</p>
+      <p>The assembled demo runs all 18 page patterns in order, so you can see the narrative working end to end — then cut what you don't need.</p>
       <div class="btn-group">
         <a class="btn btn--ink" href="demo-landing.html">Open the full demo</a>
         <a class="btn btn--ghost" href="README.md">Read the handover notes</a>
       </div>
     </section>
 
-    <p class="lab-credit"><b>Provenance.</b> Patterns studied from the public pages of omnisend.com (home, pricing, features, templates) on 10 Nov 2026. Rebuilt natively — no copied CSS or JS. Omnisend's own typefaces and photographs are not redistributed; this kit self-hosts Poppins, Lato and Rajdhani (SIL OFL) and draws every visual in CSS/SVG. Copy is written for Yozo, not lifted.</p>
-  </main>
+      </main>
 </div>
 
 <script src="js/kit.js" defer></script>

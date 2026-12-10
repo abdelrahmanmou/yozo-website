@@ -1,6 +1,6 @@
 # 06 · Feature rail → mobile accordion
 
-**Source pattern:** omnisend.com — “Same power. Smaller bill.” feature tabs
+**Section:** “Same power. Smaller bill.” feature tabs
 **File:** `components/tabs.html`
 **Modifiers:** roving tabindex, autoplay, crossfade, accordion
 

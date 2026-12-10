@@ -1,6 +1,6 @@
 # 08 · Scroll-driven stat stack
 
-**Source pattern:** omnisend.com — “Omnisend in numbers” block
+**Section:** “Yozo in numbers” block
 **File:** `components/stats.html`
 **Modifiers:** sticky, IntersectionObserver, count-up
 

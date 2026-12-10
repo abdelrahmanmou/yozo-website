@@ -1,6 +1,6 @@
 # 09 · Split proof block with player
 
-**Source pattern:** omnisend.com — Migration split block (lazy video)
+**Section:** Migration split block (lazy video)
 **File:** `components/split.html`
 **Modifiers:** 16:11 frame, lazy play, play/pause, checklist
 

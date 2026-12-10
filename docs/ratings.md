@@ -1,6 +1,6 @@
 # 11 · Third-party rating row
 
-**Source pattern:** omnisend.com — Store rating badges
+**Section:** Store rating badges
 **File:** `components/ratings.html`
 **Modifiers:** small print, factual
 

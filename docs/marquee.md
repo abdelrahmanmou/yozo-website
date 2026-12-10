@@ -1,6 +1,6 @@
 # 07 · Client logo marquee
 
-**Source pattern:** omnisend.com — Customer logo slider
+**Section:** Customer logo slider
 **File:** `components/marquee.html`
 **Modifiers:** infinite, pause on hover, mask
 

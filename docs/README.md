@@ -27,7 +27,6 @@ Every card in the Section Lab, with its source pattern, anatomy, Yozo adaptation
 
 ## Page archetypes
 
-- [Features hub](archetypes/features-hub.md) — /features/
 - [Feature detail](archetypes/feature-detail.md) — /features/campaigns.html
 - [Integrations directory](archetypes/integrations.md) — /integrations/
 - [Customer stories + reviews](archetypes/stories.md) — /stories/ · /reviews/

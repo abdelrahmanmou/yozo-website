@@ -1,6 +1,6 @@
 # 20 · Cursor spotlight
 
-**Source pattern:** omnisend.com — Hover emphasis (extended)
+**Section:** Hover emphasis (extended)
 **File:** `components/spotlight.html`
 **Modifiers:** pointermove, custom properties, isolated
 

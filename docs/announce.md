@@ -1,12 +1,12 @@
 # 01 · Announcement bar
 
-**Source pattern:** omnisend.com — Top notification, home page
+**Section:** Top notification, home page
 **File:** `components/announce.html`
 **Modifiers:** dismissible, localStorage, layout-aware
 
 ## Why it works
 
-One line at the very top sets the agenda before the logo loads. Omnisend reserves it for launches and keeps the exit obvious, so it reads as news rather than an ad.
+One line at the very top sets the agenda before the logo loads. Yozo reserves it for launches and keeps the exit obvious, so it reads as news rather than an ad.
 
 ## Anatomy & behaviour
 

@@ -1202,7 +1202,7 @@
     pathEl.textContent = path.length > 60 ? path.slice(0, 57) + "…" : path;
   }
 
-  /* ---------- animation lab (values extracted from omnisend.com) ---------- */
+  /* ---------- animation lab ---------- */
 
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

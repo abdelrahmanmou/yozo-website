@@ -2,7 +2,7 @@
 /* ==========================================================================
    Yozo Landing Kit — tokens
    Brand values are sampled from yozo.ai (public): electric blue, ink outlines,
-   sticker-bright pills, white paper. Omnisend's layout system supplies the
+   sticker-bright pills, white paper. This token sheet supplies the
    spacing/conversion rhythm. Every value below is a variable on purpose —
    re-theme a client by editing this file only.
    ========================================================================== */
@@ -767,7 +767,7 @@ ol {
 /* ---- patterns/chrome.css ---- */
 /* ==========================================================================
    Chrome: announcement bar, header, mega menu, search overlay, drawer
-   Pattern source (public): omnisend.com header — top notification, utility
+   Header — top notification, utility
    row, hover mega-menu with rolling cards, full-screen mobile panes.
    ========================================================================== */
 
@@ -1431,7 +1431,7 @@ ol {
 /* ---- patterns/hero.css ---- */
 /* ==========================================================================
    Hero — wave field, kinetic highlight, product device mock, proof row
-   Pattern source (public): omnisend.com home hero (full-bleed art, short
+   Home hero (full-bleed art, short
    punchline, dual CTA, trust microcopy) re-cut to Yozo's sticker language.
    ========================================================================== */
 
@@ -1889,7 +1889,7 @@ ol {
 /* ---- patterns/sections.css ---- */
 /* ==========================================================================
    Platform strip, promo panel, section headers
-   Pattern source (public): omnisend.com "Connect your platform" strip and
+   "Connect your platform" strip and
    "save up to 35% / migrate in 5 days" promo panel.
    ========================================================================== */
 
@@ -2141,7 +2141,7 @@ ol {
 /* ---- patterns/feature-tabs.css ---- */
 /* ==========================================================================
    Feature rail — vertical tabs on desktop, accordion on mobile
-   Pattern source (public): omnisend.com "Same power. Smaller bill." feature
+   Feature tabs section
    tab rail (7 features, image swap). Mobile accordion behaviour is re-built
    in kit.js by moving the active panel into the open row.
    ========================================================================== */
@@ -2955,8 +2955,8 @@ ol {
 /* ---- patterns/social-proof.css ---- */
 /* ==========================================================================
    Logo marquee + scroll-driven stat stack
-   Pattern source (public): omnisend.com continuous client-logo slider and
-   the "Omnisend in numbers" sticky stat block.
+   Continuous client-logo slider and
+   the "Yozo in numbers" sticky stat block.
    ========================================================================== */
 
 /* ---------- marquee ---------- */
@@ -3250,7 +3250,7 @@ ol {
 /* ---- patterns/media.css ---- */
 /* ==========================================================================
    Split media block + testimonial rail (generic carousel primitive)
-   Pattern source (public): omnisend.com migration split block (lazy autoplay
+   Migration split block (lazy autoplay
    video) and the "Trusted, tested, talked about" testimonial/video slider.
    ========================================================================== */
 
@@ -3778,7 +3778,7 @@ ol {
 /* ---- patterns/cta.css ---- */
 /* ==========================================================================
    CTA band, support proof, integration arc, giant closer
-   Pattern source (public): omnisend.com green price band, "award-winning
+   CTA band and support section
    support" stat row, 335+ integrations arc and "Start free today" closer.
    ========================================================================== */
 
@@ -4114,7 +4114,7 @@ ol {
 /* ---- patterns/faq-compare.css ---- */
 /* ==========================================================================
    FAQ accordion + plan comparison table
-   Pattern source (public): omnisend.com pricing FAQ accordion and plan
+   FAQ accordion and comparison
    comparison table with a billing toggle.
    ========================================================================== */
 
@@ -4438,7 +4438,7 @@ ol {
 /* ---- patterns/footer.css ---- */
 /* ==========================================================================
    Footer
-   Pattern source (public): omnisend.com footer (newsletter, 5 columns,
+   Global footer (newsletter, 5 columns,
    "ask an AI about us" row, disclaimer, legal + social bar).
    ========================================================================== */
 
@@ -4828,7 +4828,7 @@ ol {
 /* ==========================================================================
    Page archetypes: features hub + feature detail
    New grammar the kit was missing — wayfinding, browsing, long-form product
-   proof. Not present on the Omnisend home page; sourced from its /features/,
+   proof for Yozo's feature pages,
    /features/*/ and pricing-comparison pages.
    ========================================================================== */
 
@@ -5913,7 +5913,7 @@ ol {
 /* ---- pages/integrations.css ---- */
 /* ==========================================================================
    Page archetype: integrations directory
-   Source grammar: omnisend.com/integration/ (search, categories, A–Z, cards)
+   Integrations directory (search, categories, A–Z, cards)
    plus a detail dialog and request states the source did not have.
    ========================================================================== */
 
@@ -6521,7 +6521,7 @@ ol {
 /* ---- pages/proof.css ---- */
 /* ==========================================================================
    Page archetypes: customer stories + reviews wall
-   Source grammar: omnisend.com/resources/customers/ and /reviews-2/
+   Customer stories and reviews directory
    (metric-led cards, sticky per-provider review sidebars, rating breakdown).
    ========================================================================== */
 
@@ -7312,7 +7312,7 @@ ol {
 /* ---- pages/templates.css ---- */
 /* ==========================================================================
    Page archetype: template gallery
-   Source grammar: omnisend.com/templates/ (category jump bar, card grid,
+   Templates gallery (category jump bar, card grid,
    hover preview) plus a lightbox with a device toggle the source lacks.
    ========================================================================== */
 
@@ -8333,7 +8333,7 @@ ol {
 
 /* ---- pages/animations.css ---- */
 /* ==========================================================================
-   Animation lab — extracted 1:1 from omnisend.com
+   Animation lab — Yozo motion system
    Values below are the reference values, not ours. See _ref/ANIMATIONS.md.
    ========================================================================== */
 

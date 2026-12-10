@@ -1,6 +1,6 @@
 # 03 · Hero with kinetic highlight
 
-**Source pattern:** omnisend.com — Home hero
+**Section:** Home hero
 **File:** `components/hero.html`
 **Modifiers:** stagger, drawn waves, device mock, proof row
 

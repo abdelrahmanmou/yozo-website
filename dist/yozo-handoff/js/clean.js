@@ -1,6 +1,6 @@
 /* ==========================================================================
    Yozo clean layer — scroll motion for demo-landing.html
-   Mechanics studied from omnisend.com (public page), rebuilt from scratch:
+   Yozo landing page interactions and animations:
      1. hero recedes (scale + fade) while the white sheet slides over it
      2. fade-up reveals, staggered with --d
      3. feature accordion pinned and driven by scroll position

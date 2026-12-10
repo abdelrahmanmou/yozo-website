@@ -1,6 +1,5 @@
 # Archetype — Integrations directory
 
-**Source:** omnisend.com/integration/ (search, categories, connect states)
 **Route:** /integrations/ · **File:** src/pages/integrations.html
 
 ## Job

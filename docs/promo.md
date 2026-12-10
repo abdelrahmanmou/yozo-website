@@ -1,6 +1,6 @@
 # 05 · Offer panel with live checklist
 
-**Source pattern:** omnisend.com — “Save 35% / migrate in 5 days” panel
+**Section:** “Save 35% / migrate in 5 days” panel
 **File:** `components/promo.html`
 **Modifiers:** stat-led, dark panel, checklist
 

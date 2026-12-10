@@ -1,6 +1,6 @@
 # 16 · Plan comparison table
 
-**Source pattern:** omnisend.com — Pricing plan table
+**Section:** Pricing plan table
 **File:** `components/comparison.html`
 **Modifiers:** billing toggle, highlight column, sticky first col
 

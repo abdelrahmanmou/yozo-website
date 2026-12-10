@@ -88,7 +88,7 @@ await writeFile(path.join(root, "components", "component.css"), componentCss);
 
 for (const entry of manifest) {
   const markup = await readFile(path.join(partials, entry.include), "utf8");
-  const header = `<!-- ${entry.title}\n     Pattern ${entry.n} — adapted from omnisend.com (public UI), re-skinned for Yozo.\n     Docs: ../docs/${entry.id}.md  ·  Lives in the page as: .yk-${entry.id}\n-->\n`;
+  const header = `<!-- ${entry.title}\n     Pattern ${entry.n} — Yozo UI section.\n     Docs: ../docs/${entry.id}.md  ·  Lives in the page as: .yk-${entry.id}\n-->\n`;
   await writeFile(path.join(root, "components", entry.id + ".html"), header + markup);
 
   const page = `<!doctype html>
@@ -125,7 +125,7 @@ const list = (arr) => arr.map((x) => `- ${x}`).join("\n");
 for (const entry of manifest) {
   const md = `# ${String(entry.n).padStart(2, "0")} · ${entry.title}
 
-**Source pattern:** omnisend.com — ${entry.omnisend}
+**Section:** ${entry.source}
 **File:** \`components/${entry.id}.html\`
 **Modifiers:** ${entry.chips.join(", ")}
 
@@ -168,7 +168,6 @@ ${manifest.map((e) => `| ${String(e.n).padStart(2, "0")} | ${e.title} | [read]($
 
 ## Page archetypes
 
-- [Features hub](archetypes/features-hub.md) — /features/
 - [Feature detail](archetypes/feature-detail.md) — /features/campaigns.html
 - [Integrations directory](archetypes/integrations.md) — /integrations/
 - [Customer stories + reviews](archetypes/stories.md) — /stories/ · /reviews/
@@ -252,7 +251,7 @@ for (const entry of manifest) {
     <span class="doc__num" aria-hidden="true">${String(entry.n).padStart(2, "0")}</span>
     <div class="doc__title">
       <h2>${entry.title}</h2>
-      <p class="doc__src">Omnisend → <b>${entry.omnisend}</b></p>
+      <p class="doc__src">${entry.source}</p>
     </div>
     <div class="doc__chips">${entry.chips.map((c) => `<span class="chip">${c}</span>`).join("")}</div>
   </header>
@@ -349,7 +348,6 @@ const enStoryCards = makeStoryCards(enStories, "/stories", { caseStudy: "read th
 const arStoryCards = makeStoryCards(arStories, "/ar/stories", { caseStudy: "اقرأ دراسة الحالة", story: "اقرأ القصة" });
 
 const enPageJobs = [
-  ["features.html", "features/index.html", "/ar/features/"],
   ["feature-detail.html", "features/campaigns.html", "/ar/features/campaigns.html"],
   ["integrations.html", "integrations/index.html", "/ar/integrations/"],
   ["stories.html", "stories/index.html", "/ar/stories/"],
@@ -360,7 +358,6 @@ const enPageJobs = [
 ];
 
 const arPageJobs = [
-  ["features.html", "ar/features/index.html", "/features/"],
   ["feature-detail.html", "ar/features/campaigns.html", "/features/campaigns.html"],
   ["integrations.html", "ar/integrations/index.html", "/integrations/"],
   ["stories.html", "ar/stories/index.html", "/stories/"],
@@ -591,7 +588,6 @@ if (basePath) {
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yozo.ai/</loc></url>
-  <url><loc>https://yozo.ai/features/</loc></url>
   <url><loc>https://yozo.ai/features/campaigns.html</loc></url>
   <url><loc>https://yozo.ai/integrations/</loc></url>
   <url><loc>https://yozo.ai/templates/</loc></url>
@@ -601,7 +597,6 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>https://yozo.ai/stories/smarty-snacks.html</loc></url>
   <url><loc>https://yozo.ai/reviews/</loc></url>
   <url><loc>https://yozo.ai/ar/</loc></url>
-  <url><loc>https://yozo.ai/ar/features/</loc></url>
   <url><loc>https://yozo.ai/ar/features/campaigns.html</loc></url>
   <url><loc>https://yozo.ai/ar/integrations/</loc></url>
   <url><loc>https://yozo.ai/ar/templates/</loc></url>

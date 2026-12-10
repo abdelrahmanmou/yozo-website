@@ -1,6 +1,5 @@
 # Archetype — Customer stories + reviews
 
-**Source:** omnisend.com/resources/customers/ and /reviews-2/
 **Routes:** /stories/ · /stories/:slug · /reviews/ · **Files:** src/pages/stories.html, story-template.html, story-detail.html, reviews.html
 
 ## Job
