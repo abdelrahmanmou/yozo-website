@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://yozo.ai/</loc></url>
   <url><loc>https://yozo.ai/features/campaigns.html</loc></url>
+  <url><loc>https://yozo.ai/features/whatsapp-sms.html</loc></url>
+  <url><loc>https://yozo.ai/features/inbox.html</loc></url>
   <url><loc>https://yozo.ai/integrations/</loc></url>
   <url><loc>https://yozo.ai/templates/</loc></url>
   <url><loc>https://yozo.ai/stories/</loc></url>
@@ -11,6 +13,8 @@
   <url><loc>https://yozo.ai/reviews/</loc></url>
   <url><loc>https://yozo.ai/ar/</loc></url>
   <url><loc>https://yozo.ai/ar/features/campaigns.html</loc></url>
+  <url><loc>https://yozo.ai/ar/features/whatsapp-sms.html</loc></url>
+  <url><loc>https://yozo.ai/ar/features/inbox.html</loc></url>
   <url><loc>https://yozo.ai/ar/integrations/</loc></url>
   <url><loc>https://yozo.ai/ar/templates/</loc></url>
   <url><loc>https://yozo.ai/ar/stories/</loc></url>
