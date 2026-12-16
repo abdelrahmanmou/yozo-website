@@ -770,7 +770,7 @@
 
       empty?.classList.toggle("is-on", shown === 0);
       if (emptyQ) emptyQ.textContent = state.q || (isAr ? "هذا البحث" : "that");
-      if (count) count.textContent = isAr ? `${shown} متاح` : shown + " shown";
+      if (count) count.textContent = isAr ? `${shown.toLocaleString("ar-EG")} متاح` : shown + " shown";
       qBox?.classList.toggle("has-value", Boolean(qInput?.value));
 
       const next = new URLSearchParams();
@@ -1530,7 +1530,7 @@
         event.preventDefault();
         demoBox?.classList.remove("is-done");
         demoModal.showModal();
-        setTimeout(() => $("input", demoModal)?.focus(), 60);
+        setTimeout(() => $("input", demoModal)?.focus({ preventScroll: true }), 60);
       }),
     );
 
@@ -1544,7 +1544,20 @@
         demoForm.reportValidity();
         return;
       }
+      // Each request is posted to the leads endpoint (a Google Apps Script web app that appends a row
+      // to the leads sheet). Set it once in <meta name="yozo-leads-endpoint" content="https://...">.
+      const lead = Object.fromEntries(new FormData(demoForm).entries());
+      lead.page = location.pathname;
+      lead.lang = document.documentElement.lang || "en";
+      lead.submitted_at = new Date().toISOString();
+      const endpoint = document.querySelector('meta[name="yozo-leads-endpoint"]')?.content || window.YOZO_LEADS_ENDPOINT;
+      if (endpoint) {
+        try {
+          fetch(endpoint, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(lead) }).catch(() => {});
+        } catch (error) {}
+      }
       demoBox?.classList.add("is-done");
+      demoForm.reset();
     });
   }
 
@@ -1566,7 +1579,7 @@
 
   document.addEventListener("click", (event) => {
     const link = event.target.closest('a[href^="#"]');
-    if (!link) return;
+    if (!link || event.defaultPrevented || link.hasAttribute("data-demo-open") || link.hasAttribute("data-zena-open")) return;
     const id = link.getAttribute("href");
     if (id === "#" || id.length < 2) return;
     const target = document.querySelector(id);

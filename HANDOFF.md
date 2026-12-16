@@ -31,24 +31,28 @@ node build.mjs
 |---|---|---|
 | `/` (`index.html`) | `/ar/` (`ar/index.html`) | Main Landing (Hero A · prompt-first) |
 | `/features/campaigns.html` | `/ar/features/campaigns.html` | Email campaigns deep dive + animated app copies |
-| `/integrations/` | `/ar/integrations/` | 13 verified stores, channels & built-in tools + search/filter/modal + Zid waitlist form |
+| `/features/whatsapp-sms.html` | `/ar/features/whatsapp-sms.html` | WhatsApp & SMS feature page |
+| `/features/inbox.html` | `/ar/features/inbox.html` | Unified inbox feature page |
+| `/integrations/` | `/ar/integrations/` | 13 integrations (stores, channels, CRMs, AI · MCP) + search/filter/modal + request form |
 | `/templates/` | `/ar/templates/` | 19 real Yozo library templates (12 campaigns + 7 automated flows) |
 | `/stories/` | `/ar/stories/` | Customer stories + 13-brand wall |
 | `/stories/peach-mint.html` | `/ar/stories/peach-mint.html` | Full Peach & Mint case study |
 | `/stories/full-slang.html` | `/ar/stories/full-slang.html` | Full Slang customer story |
 | `/stories/smarty-snacks.html` | `/ar/stories/smarty-snacks.html` | Smarty Snacks customer story |
-| `/reviews/` | `/ar/reviews/` | 5.0/5 from 36 Shopify App Store reviews + excerpts |
+| `/reviews/` | `/ar/reviews/` | 5.0/5 from 54 Shopify App Store reviews + excerpts |
 | `/search/` | `/ar/search/` | Client-side instant search (`search-index.json` & `/ar/search-index.json`) |
 | `/404.html` | `/ar/404.html` | Branded 404 error page |
 
 ### Assets & Styles
 - `css/kit.css` — Base layout and component primitives
 - `css/clean.css` — Yozo brand theme (`#101116`, `#F6F3EF`, `#E0FF26`), scroll motion, animated app copies (`.ya`), demo modal, Saudi landing sections
-- `css/rtl.css` — Loaded on `/ar/` pages only; sets `IBM Plex Sans Arabic`, disables broken Arabic `letter-spacing`, flips directional SVGs, drawer slide direction, progress bars, and RTL carousel mechanics
+- `css/rtl.css` — Loaded on `/ar/` pages only; sets the Arabic font (`Zafran Arabic`, self-hosted, licensed; IBM Plex Sans Arabic fallback), disables broken Arabic `letter-spacing`, flips directional SVGs, drawer slide direction, progress bars, and RTL carousel mechanics
 - `js/kit.js` — Navigation mega-menu, mobile drawer, search overlay, search page engine (bilingual), accordions, RTL-aware carousel rail, integration filters/dialog, Book-a-Demo modal
 - `js/clean.js` — Scroll-linked hero recede, pinned 7-tab feature accordion, stacked stat deck, growing gradient cards, Hero A prompt chips/submit, Zena video modal
-- `assets/fonts/` — Self-hosted `IBM Plex Mono`, `Lato`, `Poppins`, `Rajdhani` (Arabic pages load `IBM Plex Sans Arabic` via Google Fonts; self-host `.woff2` if strict offline/zero-3P font hosting is required)
-- `assets/img/` — `yozo-wordmark.svg`, `favicon.svg`, `og-features.svg`
+- `assets/fonts/` — Self-hosted `IBM Plex Mono`, `Lato`, `Poppins`, `Rajdhani` and `Zafran-{regular,bold,black}.woff2` for Arabic text. Arabic stat-card numbers use `Alexandria` 900 from Google Fonts.
+- `assets/img/` — `yozo-wordmark.svg`, `favicon.svg`, `og-features.svg`, `shopify-plus.png`
+- `assets/img/clients/` — client logos for the logo marquee and the review cards
+- `l/` — the 19 template preview images used on `/templates/`
 - `assets/video/` — `zena.mp4` (27s), `zena-poster.jpg`
 
 ---
@@ -63,16 +67,15 @@ All links across EN and AR have been audited and verified to resolve cleanly wit
 2. **Book a Demo Modal (`[data-demo-form]`)**
    - Triggered by every `"Book a demo"` / `"احجز عرض مجاني"` / `"خلّ فريقنا ينقلك"` CTA (`[data-demo-open]`).
    - Currently handles client-side validation and displays a confirmation state in `js/kit.js`.
-   - **Developer action**: Either POST the form (`store`, `platform`, `email`) to your CRM/webhook endpoint inside `js/kit.js`, or swap `[data-demo-open]` to open your Calendly/Cal.com scheduling link.
+   - **Developer action**: set the leads endpoint (see "Demo request form → leads sheet" below), or swap `[data-demo-open]` to open a Calendly/Cal.com link.
 3. **Newsletter Form (`[data-newsletter-form]`)**
    - Currently shows client-side confirmation in `js/kit.js`.
    - **Developer action**: Wire `submit` in `js/kit.js` to your newsletter subscription endpoint.
-4. **Integration / Zid Waitlist & Story Submission Forms (`[data-request-form]`)**
-   - Used on `/integrations/#request` (Zid & custom platform waitlist) and `/stories/`.
+4. **Integration Request & Story Submission Forms (`[data-request-form]`)**
+   - Used on `/integrations/#request` (custom platform requests) and `/stories/`.
    - **Developer action**: Wire `submit` in `js/kit.js` to your backend endpoint.
-5. **External Template Preview Images (`agent.yozo.ai`)**
-   - Template cards on `/templates/` and `/ar/templates/` and the Hero A / feature-tab previews currently load PNGs from `https://agent.yozo.ai/images/yozo_library/*.png`.
-   - **Developer action**: Verify CORS/uptime on `agent.yozo.ai` or mirror those 19 PNGs into `assets/img/library/` and update image paths.
+5. **Template Preview Images**
+   - Bundled locally in `l/` (no external image host).
 6. **404 Routing**
    - Configure your web server / CDN to serve `/404.html` for missing English routes and `/ar/404.html` for missing `/ar/*` routes.
 
@@ -96,7 +99,16 @@ All raw `[NEEDS DATA]` tags were stripped from the rendered HTML so nothing unfi
 The original Saudi content brief referenced additional dedicated SEO landing pages that do not exist yet. Instead of shipping dead links, all navigation and footer links currently route cleanly to existing live pages/sections (`/ar/integrations/`, `/ar/#campaigns`, `/ar/features/campaigns.html`, `/ar/#migration`, `/ar/#start`).
 
 Build these in Phase 2 when SEO copy is finalized:
-- `/ar/salla.html`, `/ar/shopify.html`, `/ar/woocommerce.html`, `/ar/zid.html`
+- `/ar/salla.html`, `/ar/shopify.html`, `/ar/woocommerce.html`
 - `/ar/abandoned-cart.html`, `/ar/whatsapp-campaigns.html`, `/ar/zena.html`
 - `/ar/alternatives-klaviyo.html`, `/ar/migration.html`, `/ar/seasons-2027.html`
 - `/ar/security-pdpl.html`, `/ar/blog.html`
+
+## Demo request form → leads sheet (added Dec 15)
+Every "Book a free demo" button opens the same form: store URL, platform, email, phone and role
+(Media buyer / Founder / In-house marketing). On submit, `js/kit.js` posts the answers as JSON
+(plus page, language and timestamp) to the URL in `<meta name="yozo-leads-endpoint" content="…">`
+(or `window.YOZO_LEADS_ENDPOINT`). Nothing is sent until that endpoint exists.
+Suggested setup: a Google Sheet with columns submitted_at, store, platform, email, phone, role, page, lang,
+and an Apps Script web app (`doPost(e)` → `JSON.parse(e.postData.contents)` → `appendRow`), deployed
+"Anyone" and pasted into the meta tag on every page. The sheet downloads as .xlsx at any time.

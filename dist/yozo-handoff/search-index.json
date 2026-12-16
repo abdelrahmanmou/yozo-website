@@ -430,7 +430,7 @@
     "title": "Reviews",
     "type": "page",
     "url": "/reviews/index.html",
-    "desc": "5.0 out of 5 from 36 reviews on the Shopify App Store.",
+    "desc": "5.0 out of 5 from 54 reviews on the Shopify App Store.",
     "kw": "reviews rating shopify app store"
   },
   {
@@ -453,5 +453,19 @@
     "url": "/integrations/index.html",
     "desc": "Shopify, Salla, WooCommerce and every channel.",
     "kw": "integrations shopify salla woocommerce"
+  },
+  {
+    "title": "WhatsApp & SMS",
+    "type": "page",
+    "url": "/features/whatsapp-sms.html",
+    "desc": "The channels they actually open.",
+    "kw": "whatsapp sms campaigns order confirmation cart recovery"
+  },
+  {
+    "title": "Unified inbox",
+    "type": "page",
+    "url": "/features/inbox.html",
+    "desc": "Every reply. One inbox. Zena answers 24/7.",
+    "kw": "inbox zena instagram messenger site chat whatsapp support"
   }
 ]
