@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="1200" height="880">
+  <rect width="600" height="440" fill="#FAF8F5"/>
+  <rect x="28" y="24" width="544" height="392" rx="18" fill="#FFFFFF" stroke="#E9E5DD"/>
+  <rect x="220" y="52" width="160" height="28" rx="14" fill="#101116"/>
+  <text x="300" y="70" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="11" font-weight="700" fill="#D4F92D" letter-spacing="1.2">A GIFT FOR YOU</text>
+  <text x="300" y="130" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="38" font-weight="800" fill="#101116" letter-spacing="-0.8">We’ve missed you</text>
+  <text x="300" y="168" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16" fill="#4E515A">It’s been a while since your last order — so we saved</text>
+  <text x="300" y="192" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16" fill="#4E515A">a private comeback gift to welcome you back.</text>
+  <!-- Discount code box -->
+  <rect x="110" y="220" width="380" height="92" rx="14" fill="#F6F3EF" stroke="#101116" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="300" y="250" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12" font-weight="700" fill="#6E717A" letter-spacing="1.4">USE CODE AT CHECKOUT</text>
+  <text x="300" y="290" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="30" font-weight="800" fill="#101116" letter-spacing="2">WELCOME20</text>
+  <!-- CTA -->
+  <rect x="160" y="336" width="280" height="52" rx="26" fill="#101116"/>
+  <text x="300" y="368" text-anchor="middle" font-family="'Helvetica Neue', Lato, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Claim 20% off my order →</text>
+</svg>
