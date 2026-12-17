@@ -1,7 +1,3 @@
-/* Zafran Arabic (Arabic script only; Latin falls back to IBM Plex Sans Arabic) */
-@font-face{font-family:"Zafran Arabic";src:url("../assets/fonts/Zafran-regular.woff2") format("woff2");font-weight:100 450;font-style:normal;font-display:swap;size-adjust:175%;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
-@font-face{font-family:"Zafran Arabic";src:url("../assets/fonts/Zafran-bold.woff2") format("woff2");font-weight:451 750;font-style:normal;font-display:swap;size-adjust:175%;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
-@font-face{font-family:"Zafran Arabic";src:url("../assets/fonts/Zafran-black.woff2") format("woff2");font-weight:751 950;font-style:normal;font-display:swap;size-adjust:175%;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
 /* ==========================================================================
    Yozo Saudi Arabic RTL Layer (loaded only on /ar/ pages after clean.css)
    Preserves exact Yozo palette (#101116, #F6F3EF, #E0FF26) & layout rhythm
@@ -9,9 +5,9 @@
    ========================================================================== */
 
 html[dir="rtl"] body.yk-clean {
-  --font-display: "Zafran Arabic","IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
-  --font-body: "Zafran Arabic","IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
-  --font-label: "Zafran Arabic","IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-display: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-label: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
   font-family: var(--font-body);
   line-height: 1.65;
 }

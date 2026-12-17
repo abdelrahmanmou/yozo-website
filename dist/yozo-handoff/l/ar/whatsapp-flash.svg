@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="1080" height="720">
+  <rect width="540" height="360" fill="#ECE5DD"/>
+  <rect x="28" y="24" width="484" height="312" rx="16" fill="#FFFFFF"/>
+  <rect x="44" y="40" width="452" height="106" rx="12" fill="#C80815"/>
+  <text x="270" y="88" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="34" font-weight="900" fill="#FFFFFF">خصم ٤٠٪ اليوم بس</text>
+  <text x="270" y="124" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFF0F0">استخدم الكود TODAY40 عند إتمام الطلب</text>
+  <text x="488" y="182" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" font-weight="700" fill="#101116">أهلاً نورة! ⚡</text>
+  <text x="488" y="212" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" fill="#2A2D34">عرضنا الأقوى شغّال لمدة ٢٤ ساعة فقط على كل منتجات المتجر.</text>
+  <text x="488" y="240" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" fill="#2A2D34">اضغطي بالأسفل وتطبّق نسبة الخصم تلقائيًا في السلة.</text>
+  <line x1="28" y1="268" x2="512" y2="268" stroke="#EFECE6"/>
+  <text x="270" y="308" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" font-weight="700" fill="#0B7A43">تسوّقي الآن بخصم ٤٠٪ ←</text>
+</svg>

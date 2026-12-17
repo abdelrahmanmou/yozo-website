@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 560" width="920" height="1120">
+  <rect width="460" height="560" fill="#ECE5DD"/>
+  <!-- WhatsApp header -->
+  <rect width="460" height="66" fill="#FFFFFF"/>
+  <line x1="0" y1="66" x2="460" y2="66" stroke="#E2DCD4"/>
+  <circle cx="412" cy="33" r="20" fill="#101116"/>
+  <text x="412" y="39" text-anchor="middle" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" font-weight="800" fill="#D4F92D">ع</text>
+  <text x="380" y="32" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" font-weight="700" fill="#101116">دار العطور</text>
+  <circle cx="290" cy="26" r="8" fill="#25D366"/>
+  <path d="M286.5 26l2.5 2.5 4.5-5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="380" y="50" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="12" fill="#6E717A">حساب تجاري رسمي</text>
+  <!-- Message bubble -->
+  <rect x="24" y="84" width="412" height="148" rx="14" fill="#FFFFFF"/>
+  <text x="416" y="114" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="700" fill="#101116">أهلاً سارة! ✨</text>
+  <text x="416" y="142" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" fill="#22252C">وصلت تشكيلة العطور الشرقية الجديدة!</text>
+  <text x="416" y="168" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" fill="#22252C">اطلبي الآن مع توصيل مجاني داخل المملكة</text>
+  <text x="416" y="194" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B7A43">وكود خصم ١٥٪: SCENT15</text>
+  <text x="42" y="220" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="11" fill="#8C9099">١٠:٢٤ ص</text>
+  <!-- Product cards carousel -->
+  <rect x="196" y="248" width="240" height="288" rx="14" fill="#FFFFFF"/>
+  <rect x="208" y="260" width="216" height="162" rx="10" fill="#F5F0E8"/>
+  <rect x="284" y="290" width="64" height="102" rx="12" fill="#D5A863" opacity="0.88"/>
+  <rect x="298" y="274" width="36" height="20" rx="4" fill="#101116"/>
+  <text x="420" y="448" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="700" fill="#101116">عطر عود الورد — ١٠٠ مل</text>
+  <text x="420" y="472" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" font-weight="600" fill="#5A5D66">٣٢٥ ر.س</text>
+  <line x1="196" y1="490" x2="436" y2="490" stroke="#EFECE6"/>
+  <text x="316" y="519" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B7A43">اطلب الآن</text>
+  <!-- Second partial card peeking on left -->
+  <rect x="16" y="248" width="166" height="288" rx="14" fill="#FFFFFF"/>
+  <rect x="28" y="260" width="142" height="162" rx="10" fill="#EAF1F6"/>
+  <rect x="68" y="294" width="60" height="98" rx="12" fill="#2A6592" opacity="0.85"/>
+  <rect x="82" y="278" width="32" height="20" rx="4" fill="#101116"/>
+  <text x="168" y="448" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#101116">مسك البحر الأزرق</text>
+  <text x="168" y="472" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" font-weight="600" fill="#5A5D66">٢٩٠ ر.س</text>
+  <line x1="16" y1="490" x2="182" y2="490" stroke="#EFECE6"/>
+  <text x="99" y="519" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B7A43">اطلب الآن</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="1200" height="1200">
+  <rect width="600" height="600" fill="#231214"/>
+  <text x="300" y="64" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="600" fill="#E8A9A3">نعلن لك اليوم</text>
+  <text x="300" y="124" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">الأكثر مبيعًا...</text>
+  <text x="300" y="178" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="38" font-weight="800" fill="#F2ACA6">مختار خصيصًا لك!</text>
+  <text x="300" y="228" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" fill="#D8C2C0">جمعنا لك القطع اللي يطلبها عملاؤنا باستمرار في مكان واحد.</text>
+  <text x="300" y="256" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" fill="#D8C2C0">اطلبها الآن قبل نفاد الكمية.</text>
+  <rect x="172" y="286" width="256" height="52" rx="8" fill="#C94A1E"/>
+  <text x="300" y="319" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">تسوّق الأكثر مبيعًا</text>
+  <!-- Bottom white catalog preview -->
+  <rect y="370" width="600" height="36" fill="#F7D5D1"/>
+  <text x="300" y="394" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" font-weight="700" fill="#231214">الأكثر طلبًا · اختيارات العملاء · وصل حديثًا · لا تفوّتها</text>
+  <rect y="406" width="600" height="194" fill="#FFFFFF"/>
+  <text x="300" y="446" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="22" font-weight="800" fill="#101116">مختارات يعشقها عملاؤنا</text>
+  <rect x="44" y="468" width="244" height="114" rx="12" fill="#F6F3EF"/>
+  <rect x="312" y="468" width="244" height="114" rx="12" fill="#F6F3EF"/>
+  <text x="166" y="530" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="700" fill="#101116">طقم حرير فاخر</text>
+  <text x="166" y="556" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#C94A1E">٣٢٠ ر.س</text>
+  <text x="434" y="530" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="700" fill="#101116">عباية كتان صيفية</text>
+  <text x="434" y="556" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#C94A1E">٣٨٥ ر.س</text>
+</svg>

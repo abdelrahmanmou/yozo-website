@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 480" width="920" height="960">
+  <rect width="460" height="480" fill="#ECE5DD"/>
+  <rect x="24" y="24" width="412" height="354" rx="16" fill="#FFFFFF"/>
+  <!-- Brand badge -->
+  <circle cx="230" cy="86" r="34" fill="#101116"/>
+  <path d="M214 86l10 10 22-22" fill="none" stroke="#D4F92D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="230" y="148" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="20" font-weight="800" fill="#101116">تم تأكيد طلبك بنجاح</text>
+  <line x1="48" y1="168" x2="412" y2="168" stroke="#EFECE6"/>
+  <text x="408" y="202" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" font-weight="700" fill="#101116">أهلاً عبدالله،</text>
+  <text x="408" y="232" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" fill="#2A2D34">رقم الطلب: #4821</text>
+  <text x="408" y="258" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" fill="#2A2D34">عدد المنتجات: ٣ قطع</text>
+  <text x="408" y="284" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B7A43">الإجمالي: ٤٣٥ ر.س</text>
+  <text x="408" y="324" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" fill="#5A5D66">لأي استفسار عن طلبك، رد مباشرة على هذه</text>
+  <text x="408" y="346" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="14" fill="#5A5D66">الرسالة وفريقنا معك. شكرًا لثقتك بنا!</text>
+  <!-- Button -->
+  <rect x="24" y="394" width="412" height="58" rx="14" fill="#FFFFFF"/>
+  <text x="230" y="430" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" font-weight="700" fill="#0B7A43">تأكيد الطلب ومتابعة الشحنة</text>
+</svg>

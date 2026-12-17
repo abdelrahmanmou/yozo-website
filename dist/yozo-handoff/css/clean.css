@@ -3875,9 +3875,9 @@
 html[dir="rtl"] .yk-clean h1,html[dir="rtl"] .yk-clean h2,html[dir="rtl"] .yk-clean h3{letter-spacing:0;font-weight:800}
 html[dir="rtl"] .yk-clean,html[dir="rtl"] .yk-clean p,html[dir="rtl"] .yk-clean li{font-weight:400}
 html[dir="rtl"] body.yk-clean{
-  --font-display:"Zafran Arabic","IBM Plex Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
-  --font-body:"Zafran Arabic","IBM Plex Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
-  --font-label:"Zafran Arabic","IBM Plex Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-display:"IBM Plex Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-body:"IBM Plex Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-label:"IBM Plex Sans Arabic","Geeza Pro","Segoe UI",Tahoma,Arial,sans-serif;
   font-feature-settings:normal;
 }
 
@@ -3991,8 +3991,8 @@ html[dir="rtl"] .yk-clean .cl-card__num{direction:ltr;unicode-bidi:isolate;text-
 
 .cx-stack{align-self:center}
 
-.cx-hero-mail{max-width:440px;margin-inline:auto}
-.cx-hero-mail .cx-mail{max-height:520px}
+.cx-hero-mail{max-width:560px;width:100%;margin-inline:auto}
+.cx-hero-mail .cx-mail{max-height:580px}
 
 /* Integrations: the A-Z strip is mostly disabled with 13 items, so hide it; give the grid room below the sticky bar */
 .yk-az{display:none}

@@ -46,10 +46,10 @@ node build.mjs
 ### Assets & Styles
 - `css/kit.css` — Base layout and component primitives
 - `css/clean.css` — Yozo brand theme (`#101116`, `#F6F3EF`, `#E0FF26`), scroll motion, animated app copies (`.ya`), demo modal, Saudi landing sections
-- `css/rtl.css` — Loaded on `/ar/` pages only; sets the Arabic font (`Zafran Arabic`, self-hosted, licensed; IBM Plex Sans Arabic fallback), disables broken Arabic `letter-spacing`, flips directional SVGs, drawer slide direction, progress bars, and RTL carousel mechanics
+- `css/rtl.css` — Loaded on `/ar/` pages only; sets the Arabic font (`IBM Plex Sans Arabic`), disables broken Arabic `letter-spacing`, flips directional SVGs, drawer slide direction, progress bars, and RTL carousel mechanics
 - `js/kit.js` — Navigation mega-menu, mobile drawer, search overlay, search page engine (bilingual), accordions, RTL-aware carousel rail, integration filters/dialog, Book-a-Demo modal
 - `js/clean.js` — Scroll-linked hero recede, pinned 7-tab feature accordion, stacked stat deck, growing gradient cards, Hero A prompt chips/submit, Zena video modal
-- `assets/fonts/` — Self-hosted `IBM Plex Mono`, `Lato`, `Poppins`, `Rajdhani` and `Zafran-{regular,bold,black}.woff2` for Arabic text. Arabic stat-card numbers use `Alexandria` 900 from Google Fonts.
+- `assets/fonts/` — Self-hosted `IBM Plex Mono`, `Lato`, `Poppins`, `Rajdhani`. Arabic text uses `IBM Plex Sans Arabic` and Arabic stat-card numbers use `Alexandria` 900 from Google Fonts.
 - `assets/img/` — `yozo-wordmark.svg`, `favicon.svg`, `og-features.svg`, `shopify-plus.png`
 - `assets/img/clients/` — client logos for the logo marquee and the review cards
 - `l/` — the 19 template preview images used on `/templates/`
