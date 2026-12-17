@@ -6,9 +6,9 @@
   <text x="300" y="182" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" fill="#FFF9EC" opacity="0.92">تشكيلة العناية والعطور بأسعار الإطلاق المبكر لفترة محدودة.</text>
   <rect x="180" y="206" width="240" height="48" rx="8" fill="#7D1419"/>
   <text x="300" y="236" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">اكتشف المجموعة الآن</text>
-  <text x="530" y="330" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="20" font-weight="700" fill="#E8D8B3">أهلاً فهد،</text>
-  <text x="530" y="366" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" fill="#DCE6DF">جهّزنا لك أفضل أطقم الهدايا الأكثر مبيعًا مع تغليف</text>
-  <text x="530" y="394" text-anchor="end" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" fill="#DCE6DF">فاخر وتوصيل مجاني لجميع مناطق المملكة.</text>
+  <text x="530" y="330" text-anchor="start" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="20" font-weight="700" fill="#E8D8B3">أهلاً فهد،</text>
+  <text x="530" y="366" text-anchor="start" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" fill="#DCE6DF">جهّزنا لك أفضل أطقم الهدايا الأكثر مبيعًا مع تغليف</text>
+  <text x="530" y="394" text-anchor="start" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="16" fill="#DCE6DF">فاخر وتوصيل مجاني لجميع مناطق المملكة.</text>
   <line x1="56" y1="426" x2="544" y2="426" stroke="#B5914D" stroke-opacity="0.45"/>
   <text x="300" y="468" text-anchor="middle" direction="rtl" font-family="'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="15" font-weight="700" fill="#D4B77A">مختارات المجموعة</text>
   <rect x="56" y="488" width="232" height="90" rx="12" fill="#183A2B"/>
