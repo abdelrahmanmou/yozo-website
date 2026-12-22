@@ -1,33 +1,43 @@
 # Yozo website
 
-Static site in English (`/`) and Arabic (`/ar/`). Plain HTML, CSS and JS, with no build step.
+## IDs to add
 
-Upload the site to any static host. To preview it locally:
+Paste these into `YOZO_TRACKING` in `js/config.js`. A tool with no ID does not load.
 
-    python3 -m http.server 8000
+| Tool | Field in `js/config.js` | Format | Status |
+| --- | --- | --- | --- |
+| Google Tag Manager | `googleTagManager` | `GTM-XXXXXXX` | To add |
+| Google Analytics 4 | `googleAnalytics` | `G-XXXXXXXXXX` | To add |
+| Meta Pixel | `metaPixel` | Numbers only | To add |
+| Microsoft Clarity | `clarity` | Clarity project ID | To add |
+| LinkedIn Insight Tag | `linkedIn` | Partner ID, numbers only | To add |
 
-Then open http://localhost:8000
+Add these inside Google Tag Manager. They have no field in the code:
+
+| Tool | What is needed | Status |
+| --- | --- | --- |
+| Google Ads | Conversion ID (`AW-XXXXXXXXX`) and conversion label | To add |
+| Factors.ai | The tracking script or token from the Factors.ai account | To add |
+
+- The current yozo.ai already uses all of these tools, so reuse the same IDs.
+- If Tag Manager already loads the others, fill in only `googleTagManager`. Otherwise visits count twice.
+- The site has no cookie banner. Add one first if your markets need consent before tracking.
+- The events are listed at the top of `js/tracking.js`.
 
 ## Forms
 
-The forms (book a demo, newsletter, integration request, customer story, agency partners) save to the
-"Yozo website leads" Google Sheet, one tab per form. The connection is the URL in `js/config.js`.
+| Setting | Where | Status |
+| --- | --- | --- |
+| Google Apps Script URL | `YOZO_LEADS_ENDPOINT` in `js/config.js` | Already added |
+| Email that gets demo request alerts | `NOTIFY_EMAIL` in `google-apps-script/Code.gs` | Optional, empty |
 
-After the site goes live, send a test from each form and check the sheet.
+All forms save to the "Yozo website leads" Google Sheet, one tab per form. To use a different sheet or
+turn on the alerts, follow the steps at the top of `google-apps-script/Code.gs`.
 
-To use a different sheet, follow the setup steps at the top of `google-apps-script/Code.gs`.
-That folder is only for setup and does not need to be uploaded with the site.
+## API keys
 
-## Visitor tracking
-
-Paste the IDs into `YOZO_TRACKING` in `js/config.js`. Tools without an ID do not load.
-The code and the list of events are in `js/tracking.js`.
-
-- The current yozo.ai already uses Google Tag Manager, Google Analytics, Google Ads, Meta Pixel,
-  Microsoft Clarity, LinkedIn and Factors.ai, so reuse those IDs.
-- If Tag Manager already loads the others, fill in only `googleTagManager`. Otherwise visits count twice.
-- Google Ads and Factors.ai have no field here. Add them through Tag Manager.
-- The site has no cookie banner. Add one first if your markets need consent before tracking.
+None. The site does not use any secret API key. Everything in `js/config.js` is visible to visitors, so never
+put a secret key there.
 
 ## Link previews and icons
 

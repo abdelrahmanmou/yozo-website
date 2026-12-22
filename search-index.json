@@ -472,7 +472,7 @@
     "title": "Yozo MCP",
     "type": "page",
     "url": "/mcp/index.html",
-    "desc": "Run Yozo from Claude or ChatGPT.",
-    "kw": "mcp claude chatgpt codex connector ai agent tools"
+    "desc": "Run Yozo from Claude or Codex.",
+    "kw": "mcp claude codex connector ai agent tools"
   }
 ]
