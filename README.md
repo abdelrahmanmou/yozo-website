@@ -18,6 +18,25 @@ After the site goes live, send a test from each form and check the sheet.
 To use a different sheet, follow the setup steps at the top of `google-apps-script/Code.gs`.
 That folder is only for setup and does not need to be uploaded with the site.
 
+## Visitor tracking
+
+Paste the IDs into `YOZO_TRACKING` in `js/config.js`. Tools without an ID do not load.
+The code and the list of events are in `js/tracking.js`.
+
+- The current yozo.ai already uses Google Tag Manager, Google Analytics, Google Ads, Meta Pixel,
+  Microsoft Clarity, LinkedIn and Factors.ai, so reuse those IDs.
+- If Tag Manager already loads the others, fill in only `googleTagManager`. Otherwise visits count twice.
+- Google Ads and Factors.ai have no field here. Add them through Tag Manager.
+- The site has no cookie banner. Add one first if your markets need consent before tracking.
+
+## Link previews and icons
+
+- `assets/img/share-en.png` and `share-ar.png` show when a page is shared. Their addresses in each
+  page must be full URLs and use `https://yozo.ai/`. If the site goes live elsewhere, replace that
+  address in the `canonical` and `og:` tags of every page, and in `sitemap.xml`.
+- Icons: `favicon.ico`, `assets/img/favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`
+  and `site.webmanifest`. Keep `favicon.ico` in the site's top folder.
+
 ## Links to the Yozo app
 
 - Log in: https://yozo.ai/login

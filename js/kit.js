@@ -639,6 +639,7 @@
       form.removeAttribute("aria-busy");
       if (button) button.disabled = false;
       if (saved) {
+        document.dispatchEvent(new CustomEvent("yozo:form-saved", { detail: type }));
         box?.classList.add("is-done");
         form.reset();
         return;
