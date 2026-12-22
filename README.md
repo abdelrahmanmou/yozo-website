@@ -10,7 +10,7 @@ Then open http://localhost:8000
 
 ## Forms
 
-The forms (book a demo, newsletter, integration request, customer story) save to the
+The forms (book a demo, newsletter, integration request, customer story, agency partners) save to the
 "Yozo website leads" Google Sheet, one tab per form. The connection is the URL in `js/config.js`.
 
 After the site goes live, send a test from each form and check the sheet.

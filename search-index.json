@@ -460,5 +460,12 @@
     "url": "/features/inbox.html",
     "desc": "Every reply. One inbox. Zena answers 24/7.",
     "kw": "inbox zena instagram messenger site chat whatsapp support"
+  },
+  {
+    "title": "Agency partners",
+    "type": "page",
+    "url": "/partners/index.html",
+    "desc": "Run email, WhatsApp and SMS for every client store from Yozo.",
+    "kw": "agency agencies partner partners clients apply"
   }
 ]

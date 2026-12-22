@@ -4355,3 +4355,39 @@ html[dir="rtl"] .cl-chapter--v2 .cl-chapter__n{text-align:right}
 .cl-heroA__demo{font-size:17px;padding:16px 30px;border-radius:999px;gap:10px;box-shadow:0 10px 30px rgb(200 255 61/.3)}
 html[dir="rtl"] .cl-heroA__demo svg{transform:scaleX(-1)}
 .cl-hero--prompt{padding-bottom:clamp(72px,8vw,110px)}
+
+/* ==== agency partners page ==== */
+.ap-hero .yk-phero__grid{align-items:center}
+.ap-hero h1{margin-top:14px}
+.ap-form{padding:clamp(20px,2.4vw,30px);border:1px solid rgb(16 17 22 / .12);border-radius:22px;background:#fff;box-shadow:0 30px 60px -40px rgb(16 17 22 / .35);scroll-margin-top:110px}
+.ap-form h2{font-size:1.5rem;line-height:1.15}
+.ap-form .cl-demodlg__body{padding:0}
+.ap-form .cl-demodlg__ok{margin-top:16px}
+.ap-form .cl-demodlg__lede{margin:8px 0 18px}
+.ap-form .cl-demodlg__form{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+.ap-field{display:grid;gap:6px;align-content:end}
+.ap-opt{font-weight:400;color:var(--ink-soft)}
+.ap-form .cl-btn,.ap-form .yk-form-note{grid-column:1/-1}
+.ap-form .cl-btn{justify-content:center;margin-top:4px}
+.ap-form .yk-form-note{margin:0}
+.ap-why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ap-why__card{padding:24px;border:1px solid rgb(16 17 22 / .1);border-radius:18px;background:#fff}
+.ap-why__pain{padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid rgb(16 17 22 / .1);color:var(--ink-soft);font-size:.95rem}
+.ap-why__card h3{font-size:1.2rem;line-height:1.25;margin-bottom:8px}
+.ap-why__card h3+p{color:var(--ink-soft)}
+.ap-num{display:flex;flex-direction:column;color:inherit;text-decoration:none;transition:border-color .2s}
+.ap-num:hover,.ap-num:focus-visible{border-color:var(--ink)}
+.ap-num__more{margin-top:auto;padding-top:16px;font-weight:600;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:900px){.ap-why{grid-template-columns:1fr}}
+@media (max-width:480px){.ap-form .cl-demodlg__form{grid-template-columns:1fr}}
+
+/* footer contact row */
+.yk-footer__connect{border-top:1px solid rgb(255 255 255 / .14);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 32px}
+.yk-footer__connect .yk-askai{border-top:0}
+.yk-contact{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;padding:18px 0}
+.yk-contact p{margin:0}
+.yk-contact p a{font-weight:600;color:#fff;text-decoration:none}
+.yk-contact p a:hover{text-decoration:underline;text-underline-offset:3px}
+.yk-contact ul{display:flex;gap:10px;margin:0;padding:0;list-style:none}
+.yk-contact li a{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgb(255 255 255 / .28);border-radius:50%;color:#fff;transition:background .2s,color .2s}
+.yk-contact li a:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}

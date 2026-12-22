@@ -4,6 +4,7 @@
      newsletter_signup    newsletter form saved
      integration_request  integration form saved
      story_request        customer story form saved
+     partner_request      agency partner form saved
      demo_open            a "Book a demo" button opened the form
      signup_click         click to https://yozo.ai/signup
      login_click          click to https://yozo.ai/login
@@ -82,6 +83,7 @@
     newsletter: ["newsletter_signup"],
     integration: ["integration_request"],
     story: ["story_request"],
+    partner: ["partner_request"],
   };
   document.addEventListener("yozo:form-saved", (event) => {
     const found = FORM_EVENTS[event.detail];

@@ -1,13 +1,13 @@
 /**
  * Yozo website forms -> Google Sheet
  *
- * Saves demo requests, newsletter sign-ups, integration requests and customer story
- * requests, each in its own tab.
+ * Saves demo requests, newsletter sign-ups, integration requests, customer story requests
+ * and agency partner applications, each in its own tab.
  *
  * SETUP
  * 1. Create a Google Sheet, then open Extensions > Apps Script.
  * 2. Delete what is there, paste this whole file and save.
- * 3. Choose "setup" in the toolbar, click Run and allow access. This creates the four tabs.
+ * 3. Choose "setup" in the toolbar, click Run and allow access. This creates the five tabs.
  * 4. Deploy > New deployment > type "Web app".
  *      Execute as:      Me
  *      Who has access:  Anyone
@@ -40,6 +40,11 @@ const FORMS = {
     tab: 'Customer stories',
     fields: ['store', 'email'],
     required: ['store', 'email'],
+  },
+  partner: {
+    tab: 'Agency partners',
+    fields: ['agency', 'name', 'email', 'phone', 'agency_url', 'clients'],
+    required: ['agency', 'name', 'email'],
   },
 };
 const EXTRA = ['lang', 'page'];
@@ -99,10 +104,11 @@ function getTab_(book, form) {
   return tab;
 }
 
-// Trims the value and stops Sheets from reading it as a formula ("+20 100..." or "=...").
+// Trims the value and saves it as plain text, so Sheets keeps the 0 in "0100..." and never
+// reads "+20 100..." or "=..." as a formula. The leading ' does not show in the sheet.
 function clean_(value) {
   const text = String(value === undefined || value === null ? '' : value).trim().slice(0, 500);
-  return /^[=+\-@]/.test(text) ? "'" + text : text;
+  return text ? "'" + text : '';
 }
 
 // The row is already saved by now, so an email problem must not fail the request.

@@ -911,7 +911,7 @@
     });
   }
 
-  /* ---------- integration + customer story requests ---------- */
+  /* ---------- integration, customer story + agency partner requests ---------- */
 
   $$("[data-request]").forEach((box) => {
     const form = $("[data-request-form]", box);

@@ -212,8 +212,7 @@ html[dir="rtl"] .yk-totop {
 
 /* Breadcrumb separator flip */
 html[dir="rtl"] .yk-crumbs li + li::before {
-  transform: scaleX(-1);
-  display: inline-block;
+  rotate: -135deg;
 }
 
 /* Integrations card & dialog */
