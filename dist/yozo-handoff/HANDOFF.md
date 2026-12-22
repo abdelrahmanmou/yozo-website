@@ -35,10 +35,9 @@ node build.mjs
 | `/features/inbox.html` | `/ar/features/inbox.html` | Unified inbox feature page |
 | `/integrations/` | `/ar/integrations/` | 13 integrations (stores, channels, CRMs, AI · MCP) + search/filter/modal + request form |
 | `/templates/` | `/ar/templates/` | 19 real Yozo library templates (12 campaigns + 7 automated flows) |
-| `/stories/` | `/ar/stories/` | Customer stories + 13-brand wall |
-| `/stories/peach-mint.html` | `/ar/stories/peach-mint.html` | Full Peach & Mint case study |
-| `/stories/full-slang.html` | `/ar/stories/full-slang.html` | Full Slang customer story |
-| `/stories/smarty-snacks.html` | `/ar/stories/smarty-snacks.html` | Smarty Snacks customer story |
+| `/stories/` | `/ar/stories/` | Customer stories: two case study banners + brand wall |
+| `/stories/more-cottons.html` | `/ar/stories/more-cottons.html` | More Cottons case study (real figures, Oct–Nov 2026) |
+| `/stories/zeperfume.html` | `/ar/stories/zeperfume.html` | ZePerfume case study (real figures, Oct–Nov 2026) |
 | `/reviews/` | `/ar/reviews/` | 5.0/5 from 54 Shopify App Store reviews + excerpts |
 | `/search/` | `/ar/search/` | Client-side instant search (`search-index.json` & `/ar/search-index.json`) |
 | `/404.html` | `/ar/404.html` | Branded 404 error page |
@@ -87,7 +86,6 @@ All raw `[NEEDS DATA]` tags were stripped from the rendered HTML so nothing unfi
 
 - [ ] **Arabic Zena demo video & poster**: `/ar/index.html` currently uses the English 27s `/assets/video/zena.mp4` + `zena-poster.jpg`. Replace with an Arabic Zena demo video & poster once recorded, and confirm live Arabic Zena support across Website, WhatsApp, Instagram, and Messenger.
 - [ ] **Saudi merchant logos & case study**: The Arabic marquee currently displays Yozo's 13 verified global brands and the 3 verified Shopify testimonials (`Full Slang`, `Smarty Snacks`, `Peach & Mint`). Add verified Saudi merchant logos, merchant countries/sectors, and a dedicated Saudi case study once approved by customers.
-- [ ] **Peach & Mint campaign metrics**: On `/stories/peach-mint.html`, the 3 dashed result cards (`[Emails sent]`, `[Open rate]`, `[Revenue from campaigns]`) still require real figures pulled from Yozo reporting with Peach & Mint's approval. (The Arabic version displays Yozo's verified platform-wide totals `9M+`, `30%+`, `5.0/5` in the meantime.)
 - [ ] **Arabic support hours**: Confirm official Saudi support hours (KSA time) to display in the Support section (`src/ar/partials/support.html`).
 - [ ] **PDPL / Data Residency**: Once legal signs off on Saudi PDPL / data residency language, add a dedicated `/ar/security-pdpl.html` page and link it in the FAQ & footer.
 - [ ] **Official platform logo compliance**: Salla, Shopify, WooCommerce, WhatsApp, Instagram, and Messenger SVGs are bundled in `src/logos.json` (Simple Icons CC0). Optionally do a final brand-guideline review with Salla/Meta/Shopify.

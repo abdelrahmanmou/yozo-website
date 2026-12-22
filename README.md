@@ -9,7 +9,7 @@ Design source of truth is **Figma** (for the Webflow build). This repo holds the
 - `/features/campaigns.html` — Email campaigns
 - `/integrations/` — Integrations
 - `/templates/` — Templates
-- `/stories/` — Stories (`/stories/peach-mint.html`, `/stories/full-slang.html`, `/stories/smarty-snacks.html`)
+- `/stories/` — Stories (`/stories/more-cottons.html`, `/stories/zeperfume.html`)
 - `/reviews/` — Reviews
 - `/search/` — Search
 - `/404.html` — 404
@@ -19,7 +19,7 @@ Design source of truth is **Figma** (for the Webflow build). This repo holds the
 - `/ar/features/campaigns.html` — Email campaigns
 - `/ar/integrations/` — Integrations
 - `/ar/templates/` — Templates
-- `/ar/stories/` — Stories (`/ar/stories/peach-mint.html`, `/ar/stories/full-slang.html`, `/ar/stories/smarty-snacks.html`)
+- `/ar/stories/` — Stories (`/ar/stories/more-cottons.html`, `/ar/stories/zeperfume.html`)
 - `/ar/reviews/` — Reviews
 - `/ar/search/` — Search
 - `/ar/404.html` — 404

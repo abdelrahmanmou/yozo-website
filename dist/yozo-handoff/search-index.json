@@ -399,27 +399,6 @@
     "kw": "built integration"
   },
   {
-    "title": "Full Slang",
-    "type": "story",
-    "url": "/stories/full-slang.html",
-    "desc": "Automates everything, even the email designs.",
-    "kw": "customer story review email marketing that scales ai agent support email designs, automated"
-  },
-  {
-    "title": "Smarty Snacks",
-    "type": "story",
-    "url": "/stories/smarty-snacks.html",
-    "desc": "New features rolling out almost every week.",
-    "kw": "customer story review a team that listens to feedback new features almost every week supportive, easy-to-reach team flexibility"
-  },
-  {
-    "title": "Peach & Mint",
-    "type": "story",
-    "url": "/stories/peach-mint.html",
-    "desc": "Creating email & WhatsApp campaigns is now effortless.",
-    "kw": "customer story review email and whatsapp campaigns smart campaign recommendations brand assets for on-brand designs a professional, supportive team"
-  },
-  {
     "title": "Templates",
     "type": "page",
     "url": "/templates/index.html",
@@ -432,6 +411,20 @@
     "url": "/reviews/index.html",
     "desc": "5.0 out of 5 from 54 reviews on the Shopify App Store.",
     "kw": "reviews rating shopify app store"
+  },
+  {
+    "title": "More Cottons",
+    "type": "story",
+    "url": "/stories/more-cottons.html",
+    "desc": "EGP 4.74M of Yozo-attributed sales across 11.11 and Black Friday.",
+    "kw": "case study customer story more cottons home linens egypt black friday 11.11 sms whatsapp email flows zena ai"
+  },
+  {
+    "title": "ZePerfume",
+    "type": "story",
+    "url": "/stories/zeperfume.html",
+    "desc": "EGP 2.38M attributed in two months; Zena turned one in nine chats into an order.",
+    "kw": "case study customer story zeperfume fragrance perfume egypt black friday cart recovery whatsapp zena ai"
   },
   {
     "title": "Customer stories",
