@@ -8,16 +8,15 @@ Upload the site to any static host. To preview it locally:
 
 Then open http://localhost:8000
 
-## Before launch: connect the forms
+## Forms
 
-The forms (book a demo, newsletter, integration request, customer story) save to a Google Sheet.
-**They show an error until this is done:**
+The forms (book a demo, newsletter, integration request, customer story) save to the
+"Yozo website leads" Google Sheet, one tab per form. The connection is the URL in `js/config.js`.
 
-1. Follow the setup steps at the top of `google-apps-script/Code.gs`.
-2. Paste the web app URL into `js/config.js`.
-3. Send a test from each form and check the sheet.
+After the site goes live, send a test from each form and check the sheet.
 
-`google-apps-script/` is only for setup and does not need to be uploaded with the site.
+To use a different sheet, follow the setup steps at the top of `google-apps-script/Code.gs`.
+That folder is only for setup and does not need to be uploaded with the site.
 
 ## Links to the Yozo app
 
