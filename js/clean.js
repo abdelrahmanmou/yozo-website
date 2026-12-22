@@ -254,3 +254,81 @@
   );
   apps.forEach((a) => io.observe(a));
 })();
+
+/* ---------- doc round: word reveal + ask-AI copy ---------- */
+(() => {
+  const words = document.querySelectorAll("[data-cl-words]");
+  words.forEach((el) => {
+    let i = 0;
+    const walk = (node) => {
+      [...node.childNodes].forEach((c) => {
+        if (c.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach((t) => {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { frag.append(" "); return; }
+            const s = document.createElement("span");
+            s.className = "cl-w"; s.style.setProperty("--wi", i++); s.textContent = t;
+            frag.append(s);
+          });
+          c.replaceWith(frag);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    };
+    walk(el);
+    if (!("IntersectionObserver" in window)) { el.classList.add("is-in"); return; }
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { el.classList.add("is-in"); io.disconnect(); } }), { threshold: 0.35 });
+    io.observe(el);
+  });
+
+  let toast;
+  document.querySelectorAll("[data-ask-copy]").forEach((a) => {
+    a.addEventListener("click", () => {
+      const text = a.getAttribute("data-ask-copy");
+      const ar = document.documentElement.lang.startsWith("ar");
+      const msg = ar ? "نسخنا السؤال، الصقه في Gemini" : "Prompt copied — paste it into Gemini";
+      try { navigator.clipboard.writeText(text); } catch (e) {}
+      if (!toast) { toast = document.createElement("div"); toast.className = "cl-toast"; toast.setAttribute("role", "status"); document.body.append(toast); }
+      toast.textContent = msg; toast.classList.add("is-on");
+      setTimeout(() => toast.classList.remove("is-on"), 3600);
+    });
+  });
+})();
+
+/* Links to a feature tab (#panel-forms, #panel-flows…): open that tab and scroll to it, also from other pages */
+(() => {
+  const go = (hash, smooth) => {
+    if (!/^#panel-[\w-]+$/.test(hash || "")) return false;
+    const tab = document.querySelector('[data-tab][aria-controls="' + hash.slice(1) + '"]');
+    if (!tab) return false;
+    const sec = tab.closest("[data-cl-scrolltabs]") || tab.closest("section");
+    const tabs = [...sec.querySelectorAll("[data-tab]")];
+    const i = tabs.indexOf(tab), n = tabs.length;
+    const top = sec.getBoundingClientRect().top + window.scrollY;
+    const travel = sec.offsetHeight - window.innerHeight;
+    document.querySelectorAll("[data-mega-panel].is-open,[data-mega-trigger][aria-expanded='true']").forEach((el) => {
+      el.classList.remove("is-open");
+      if (el.hasAttribute("aria-expanded")) el.setAttribute("aria-expanded", "false");
+    });
+    if (travel > window.innerHeight * 0.5) {
+      window.scrollTo({ top: top + ((i + 0.5) / n) * travel, behavior: smooth ? "smooth" : "auto" });
+    } else {
+      tab.click();
+      const head = document.querySelector("[data-header]");
+      window.scrollTo({ top: top - (head ? head.offsetHeight : 80), behavior: smooth ? "smooth" : "auto" });
+    }
+    return true;
+  };
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[href*='#panel-']");
+    if (!a) return;
+    const u = new URL(a.getAttribute("href"), location.href);
+    const same = u.pathname.replace(/index\.html$/, "") === location.pathname.replace(/index\.html$/, "");
+    if (same && go(u.hash, true)) { e.preventDefault(); e.stopPropagation(); history.replaceState(null, "", u.hash); }
+  }, true);
+  window.addEventListener("hashchange", () => go(location.hash, true));
+  if (location.hash.startsWith("#panel-")) {
+    const run = () => setTimeout(() => go(location.hash, false), 300);
+    if (document.readyState === "complete") run(); else window.addEventListener("load", run);
+  }
+})();

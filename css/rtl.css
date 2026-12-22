@@ -107,7 +107,7 @@ html[dir="rtl"] .yk-tilecard__arrow {
 
 /* Mobile drawer nested pane slides from opposite direction in RTL */
 html[dir="rtl"] .yk-drawer.is-nested .yk-drawer__panes {
-  transform: translateX(100%);
+  transform: translateX(50%);
 }
 
 /* Hero A prompt & corner stats in RTL */
@@ -244,3 +244,10 @@ html[dir="rtl"] .yk-mini {
     padding: 10px;
   }
 }
+
+/* Promo stat: sit on the right edge with the rest of the text column */
+html[dir="rtl"] .cl-promo__stat { direction: rtl; text-align: right; }
+
+/* Arabic numerals for step and list counters */
+html[dir="rtl"] .yk-step::before{content:"٠" counter(step,arabic-indic)}
+html[dir="rtl"] .yk-annot li::before{content:counter(annot,arabic-indic)}
