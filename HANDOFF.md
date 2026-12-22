@@ -21,7 +21,7 @@ npx serve dist/yozo-handoff -l 4173
 node build.mjs
 ```
 - Zero npm build dependencies (pure Node.js ES modules, Node 18+).
-- `dist/yozo-handoff/` is completely self-contained and excludes all reference files, Section Lab files, and legacy redirects. Upload `dist/yozo-handoff/` directly to any static host (Vercel, Cloudflare Pages, Netlify, S3/CloudFront).
+- `dist/yozo-handoff/` is completely self-contained and excludes all reference files, Section Lab files, and legacy redirects. Upload `dist/yozo-handoff/` directly to any static host (Vercel, Netlify, S3/CloudFront).
 
 ---
 
