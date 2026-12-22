@@ -250,3 +250,8 @@ html[dir="rtl"] .cl-promo__stat { direction: rtl; text-align: right; }
 /* Arabic numerals for step and list counters */
 html[dir="rtl"] .yk-step::before{content:"٠" counter(step,arabic-indic)}
 html[dir="rtl"] .yk-annot li::before{content:counter(annot,arabic-indic)}
+
+/* the footer newsletter box was wider than small screens */
+html[dir="rtl"] .yk-footer__top > *,
+html[dir="rtl"] .yk-newsletter > *,
+html[dir="rtl"] .yk-newsletter input { min-width: 0; max-width: 100%; }

@@ -194,5 +194,12 @@
     "url": "/ar/partners/index.html",
     "desc": "أدِر حملات كل متاجر عملائك من يوزو.",
     "kw": "وكالة وكالات شريك شركاء عملاء"
+  },
+  {
+    "title": "يوزو MCP",
+    "type": "page",
+    "url": "/ar/mcp/index.html",
+    "desc": "شغّل يوزو من Claude أو ChatGPT.",
+    "kw": "mcp claude chatgpt موصل ربط ذكاء اصطناعي"
   }
 ]

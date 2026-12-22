@@ -38,6 +38,12 @@ The code and the list of events are in `js/tracking.js`.
 - Icons: `favicon.ico`, `assets/img/favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`
   and `site.webmanifest`. Keep `favicon.ico` in the site's top folder.
 
+## Yozo MCP page
+
+`mcp/` and `ar/mcp/`, with their own `css/mcp.css` and `js/mcp.js`. The email examples are standalone
+HTML emails in `mcp/emails/`, shown on the page in frames. If the server sends `X-Frame-Options` or
+`frame-ancestors`, allow frames from the same site.
+
 ## Links to the Yozo app
 
 - Log in: https://yozo.ai/login

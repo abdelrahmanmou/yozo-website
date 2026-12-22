@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yozo MCP — run your store’s marketing from Claude or ChatGPT | Yozo</title>
+<meta name="description" content="Connect Yozo to Claude or ChatGPT and create campaigns, design emails, build flows, set up pop-ups, train Zena and read results by asking.">
+<meta name="theme-color" content="#101116">
+<link rel="canonical" href="https://yozo.ai/mcp/">
+<link rel="alternate" hreflang="en" href="https://yozo.ai/mcp/">
+<link rel="alternate" hreflang="ar" href="https://yozo.ai/ar/mcp/">
+<link rel="alternate" hreflang="x-default" href="https://yozo.ai/mcp/">
+<meta property="og:site_name" content="Yozo">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yozo.ai/mcp/">
+<meta property="og:title" content="Yozo MCP — run your store’s marketing from Claude or ChatGPT">
+<meta property="og:description" content="Connect Yozo to Claude or ChatGPT and create campaigns, design emails, build flows, set up pop-ups, train Zena and read results by asking.">
+<meta property="og:image" content="https://yozo.ai/assets/img/share-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Yozo — All-In-One Customer Retention Platform for E-Commerce">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Hanken+Grotesk:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/kit.css">
+<link rel="stylesheet" href="../css/clean.css">
+<link rel="stylesheet" href="../css/mcp.css">
+</head>
+<body id="top" class="yk-clean cl-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="yk-progress" data-progress aria-hidden="true"><i></i></div>
+
+<div class="yk-announce" data-announce role="region" aria-label="Announcement">
+  <span class="yk-announce__tag">New</span>
+  <span>Zena AI now answers site chat, Instagram, Messenger and WhatsApp. <a href="../index.html#ai-agent">Meet Zena</a></span>
+  <button class="yk-announce__close" type="button" data-announce-close aria-label="Dismiss announcement">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<header class="yk-header" data-header>
+  <div class="yk-utility">
+    <div class="container container--wide yk-utility__group" style="justify-content: flex-end">
+      <a href="../partners/index.html">Agency partners</a>
+      <a href="../ar/mcp/index.html" lang="ar" dir="rtl" hreflang="ar-SA" class="cl-lang-switch">العربية</a>
+      <span class="yk-utility__divider" aria-hidden="true"></span>
+      <button class="yk-icon-btn" type="button" data-search-open aria-label="Search the site">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" stroke="currentColor" stroke-width="1.7"/><path d="m10.6 10.6 3.6 3.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <a href="https://yozo.ai/login" rel="noopener">Log in
+        <svg width="5" height="9" viewBox="0 0 5 9" fill="none" aria-hidden="true"><path d="M1 7.5 3.6 4.86a1.2 1.2 0 0 0 0-1.72L1 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="container container--wide yk-nav">
+    <a class="yk-brand" href="../index.html" aria-label="Yozo home">
+      <svg class="cl-wordmark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 240"><path fill="currentColor" fill-rule="evenodd" d="M697,8 693,13 690,19 689,25 688,26 688,212 689,213 690,219 696,229 702,234 708,237 715,238 716,239 867,239 868,238 875,237 881,234 891,223 893,219 894,212 895,211 895,28 894,27 893,20 888,11 882,5 876,2 870,1 869,0 713,0 712,1 709,1ZM811,63 815,65 818,70 818,73 820,78 820,82 821,83 821,87 822,88 822,92 823,93 823,97 824,98 824,102 825,103 825,107 826,108 826,112 827,113 827,117 828,118 829,126 830,127 830,131 831,132 831,138 828,142 812,151 799,160 796,161 782,171 776,174 769,174 766,171 764,166 764,162 763,161 763,157 762,156 762,152 761,151 761,147 760,146 760,142 759,141 759,137 758,136 758,132 757,131 757,127 756,126 754,112 752,107 752,100 757,95 769,87 772,86 777,82 790,75 806,64ZM508,0 503,4 501,9 499,11 492,24 488,29 487,32 483,37 477,49 465,68 465,75 468,78 471,78 472,79 535,79 537,80 540,84 540,90 536,95 530,99 459,159 459,161 458,162 458,211 459,212 459,215 460,216 461,221 464,226 470,232 476,236 478,236 481,238 485,238 486,239 614,239 615,238 617,238 620,236 622,231 624,229 634,211 638,206 639,203 647,191 650,184 657,174 659,170 659,164 655,160 592,160 587,158 584,154 584,148 599,134 600,134 605,129 616,121 630,108 640,101 665,79 666,77 666,29 665,28 665,23 664,22 664,20 661,14 654,6 651,5 647,2 641,1 640,0ZM242,5 233,15 229,26 229,211 230,212 231,219 235,226 243,234 249,237 256,238 257,239 408,239 409,238 416,237 426,231 431,225 435,217 435,214 436,213 436,26 435,25 434,19 431,13 427,9 427,8 423,5 415,1 412,1 411,0 255,0 254,1 250,1ZM355,64 358,67 360,72 360,76 361,77 361,81 362,82 362,86 363,87 363,91 364,92 364,97 366,102 366,106 367,107 367,111 368,112 368,116 369,117 369,121 370,122 370,126 371,127 371,131 372,132 372,138 369,142 360,147 355,151 352,152 350,154 347,155 345,157 342,158 318,174 311,174 307,171 306,166 305,165 305,160 304,159 303,150 301,145 301,141 300,140 298,126 296,121 296,117 295,116 295,112 294,111 294,107 293,106 293,101 298,95 304,92 315,84 328,77 333,73 336,72 347,64 350,64 351,63ZM195,6 188,2 182,1 181,0 117,0 115,1 112,4 112,73 107,79 100,79 98,78 95,74 95,12 93,8 90,6 85,6 79,9 65,19 62,20 57,24 44,31 17,49 4,56 0,60 0,115 3,118 5,119 106,119 111,123 111,125 112,126 112,133 107,139 52,139 51,140 49,140 46,143 36,163 36,165 33,171 31,173 31,175 23,190 23,192 21,194 21,196 5,227 4,232 5,233 5,235 8,238 10,238 11,239 179,239 180,238 184,238 189,236 191,234 194,233 201,226 205,219 206,213 207,212 207,28 206,27 206,23 205,22 204,17 200,11Z"/></svg><span class="visually-hidden">Yozo</span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="yk-menu">
+        <li>
+          <button class="yk-menu__link" type="button" aria-expanded="false" aria-controls="mega-product" data-mega-trigger>
+            Features
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="M1.5 1.5 4.14 4.14a1.2 1.2 0 0 0 1.72 0L8.5 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </button>
+
+          <div class="yk-mega" id="mega-product" data-mega-panel>
+            <div class="yk-mega__grid">
+              <div>
+                <span class="yk-mega__col-title">Campaigns</span>
+                <div class="yk-mega__list">
+                  <a class="yk-mega__link" href="../features/campaigns.html">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16v11H4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg>
+                    <b>Email campaigns</b><small>One prompt. Copy, design and send.</small>
+                  </a>
+                  <a class="yk-mega__link" href="../features/whatsapp-sms.html">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="2.5" width="11" height="19" rx="2.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.2 18.4h2.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 6.5h7v5.2h-3.3l-2.4 2v-2h-1.3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="var(--paper,#fff)"/></svg>
+                    <b>WhatsApp &amp; SMS</b><small>Same agent, the channels they open.</small>
+                  </a>
+                  <a class="yk-mega__link" href="../features/inbox.html">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 13.5 6.2 5h11.6l2.7 8.5V19h-17z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 13.5h5.2l1.3 2.3h4l1.3-2.3h5.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <b>Unified inbox</b><small>IG, Messenger, site chat and WhatsApp in one.</small>
+                  </a>
+                </div>
+              </div>
+
+              <div>
+                <span class="yk-mega__col-title">Capture &amp; convert</span>
+                <div class="yk-mega__list">
+                  <a class="yk-mega__link" href="../index.html#panel-forms">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 8h5M18.5 5.5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <b>Popups &amp; forms</b><small>Email and phone capture with consent.</small>
+                  </a>
+                  <a class="yk-mega__link" href="../index.html#ratings">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 9h8M8 13h8M8 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <b>Reviews</b><small>Collect and embed reviews on autopilot.</small>
+                  </a>
+                  <a class="yk-mega__link" href="../index.html#panel-flows">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <b>Flows</b><small>Welcome, cart and win-back, written for you.</small>
+                  </a>
+                </div>
+              </div>
+
+              <div>
+                <span class="yk-mega__col-title">Yozo AI</span>
+                <div class="yk-roll" data-roll>
+                  <div class="yk-roll__track">
+                    <a class="yk-roll__item" href="../mcp/index.html" data-mcp-link>
+                      <b><span class="chip chip--lime" style="padding:1px 6px">New</span> Yozo MCP</b>
+                      <p>Run Yozo from Claude or ChatGPT.</p>
+                    </a>
+                    <a class="yk-roll__item" href="../features/campaigns.html#agent">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Write the email</b>
+                      <p>One line in, a designed email on brand out.</p>
+                    </a>
+                    <a class="yk-roll__item" href="../features/inbox.html">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Zena answers</b>
+                      <p>24/7 chat on site, IG, Messenger and WhatsApp.</p>
+                    </a>
+                    <a class="yk-roll__item" href="../features/campaigns.html#agent">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Stay on brand</b>
+                      <p>Reads your site once, applies logo, colours and voice.</p>
+                    </a>
+                    <a class="yk-roll__item" href="../index.html#ratings">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> Collect reviews</b>
+                      <p>Ask at the right moment, embed without code.</p>
+                    </a>
+                    <a class="yk-roll__item" href="../features/inbox.html">
+                      <b><span class="chip chip--lime" style="padding:1px 6px">AI</span> One inbox</b>
+                      <p>Every reply unified, assigned and searchable.</p>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="yk-mega__feature">
+                <span class="chip chip--lime" style="align-self:flex-start">One AI agent</span>
+                <h4>Idea to inbox in seconds.</h4>
+                <p>Connect Shopify, Salla or WooCommerce and launch your first campaign today.</p>
+                <a class="btn btn--lime btn--sm" href="../index.html#campaigns">All features</a>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li><a class="yk-menu__link" href="../index.html#migration">Migration</a></li>
+        <li><a class="yk-menu__link" href="../integrations/index.html">Integrations</a></li>
+        <li><a class="yk-menu__link" href="../stories/index.html">Customers</a></li>
+        <li><a class="yk-menu__link" href="../templates/index.html">Templates</a></li>
+      </ul>
+    </nav>
+
+    <div class="yk-nav__spacer"></div>
+
+    <div class="yk-nav__actions">
+      <a class="btn btn--ghost btn--sm" href="../index.html#start" data-demo-open>Book a free demo</a>
+      <a class="btn btn--sm" href="https://yozo.ai/signup" rel="noopener">Try Yozo</a>
+      <button class="yk-burger" type="button" aria-expanded="false" aria-controls="drawer" data-drawer-open aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="yk-search" data-search role="dialog" aria-modal="true" aria-label="Search">
+  <div class="yk-search__panel">
+    <form class="yk-search__row" action="../search/index.html" method="get" role="search">
+      <button class="yk-icon-btn" type="submit" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" stroke="currentColor" stroke-width="1.6"/><path d="m10.6 10.6 3.6 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <input type="search" name="q" placeholder="Search features, templates, stories…" data-search-input aria-label="Search features, templates and stories">
+      <button class="yk-icon-btn" type="button" data-search-close aria-label="Close search">
+        <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+    <p class="yk-search__hint">Popular</p>
+    <div class="yk-search__tags">
+      <a href="../features/campaigns.html">Email campaigns</a>
+      <a href="../features/whatsapp-sms.html">WhatsApp &amp; SMS</a>
+      <a href="../index.html#campaigns">Zena AI chat</a>
+      <a href="../templates/index.html">Templates</a>
+      <a href="../integrations/index.html">Integrations</a>
+    </div>
+  </div>
+</div>
+
+<aside class="yk-drawer" id="drawer" data-drawer aria-label="Mobile menu" aria-hidden="true">
+  <div class="yk-drawer__panes">
+    <div class="yk-drawer__pane">
+      <div class="yk-drawer__top">
+        <a class="yk-brand" href="../index.html"><svg class="cl-wordmark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 240"><path fill="currentColor" fill-rule="evenodd" d="M697,8 693,13 690,19 689,25 688,26 688,212 689,213 690,219 696,229 702,234 708,237 715,238 716,239 867,239 868,238 875,237 881,234 891,223 893,219 894,212 895,211 895,28 894,27 893,20 888,11 882,5 876,2 870,1 869,0 713,0 712,1 709,1ZM811,63 815,65 818,70 818,73 820,78 820,82 821,83 821,87 822,88 822,92 823,93 823,97 824,98 824,102 825,103 825,107 826,108 826,112 827,113 827,117 828,118 829,126 830,127 830,131 831,132 831,138 828,142 812,151 799,160 796,161 782,171 776,174 769,174 766,171 764,166 764,162 763,161 763,157 762,156 762,152 761,151 761,147 760,146 760,142 759,141 759,137 758,136 758,132 757,131 757,127 756,126 754,112 752,107 752,100 757,95 769,87 772,86 777,82 790,75 806,64ZM508,0 503,4 501,9 499,11 492,24 488,29 487,32 483,37 477,49 465,68 465,75 468,78 471,78 472,79 535,79 537,80 540,84 540,90 536,95 530,99 459,159 459,161 458,162 458,211 459,212 459,215 460,216 461,221 464,226 470,232 476,236 478,236 481,238 485,238 486,239 614,239 615,238 617,238 620,236 622,231 624,229 634,211 638,206 639,203 647,191 650,184 657,174 659,170 659,164 655,160 592,160 587,158 584,154 584,148 599,134 600,134 605,129 616,121 630,108 640,101 665,79 666,77 666,29 665,28 665,23 664,22 664,20 661,14 654,6 651,5 647,2 641,1 640,0ZM242,5 233,15 229,26 229,211 230,212 231,219 235,226 243,234 249,237 256,238 257,239 408,239 409,238 416,237 426,231 431,225 435,217 435,214 436,213 436,26 435,25 434,19 431,13 427,9 427,8 423,5 415,1 412,1 411,0 255,0 254,1 250,1ZM355,64 358,67 360,72 360,76 361,77 361,81 362,82 362,86 363,87 363,91 364,92 364,97 366,102 366,106 367,107 367,111 368,112 368,116 369,117 369,121 370,122 370,126 371,127 371,131 372,132 372,138 369,142 360,147 355,151 352,152 350,154 347,155 345,157 342,158 318,174 311,174 307,171 306,166 305,165 305,160 304,159 303,150 301,145 301,141 300,140 298,126 296,121 296,117 295,116 295,112 294,111 294,107 293,106 293,101 298,95 304,92 315,84 328,77 333,73 336,72 347,64 350,64 351,63ZM195,6 188,2 182,1 181,0 117,0 115,1 112,4 112,73 107,79 100,79 98,78 95,74 95,12 93,8 90,6 85,6 79,9 65,19 62,20 57,24 44,31 17,49 4,56 0,60 0,115 3,118 5,119 106,119 111,123 111,125 112,126 112,133 107,139 52,139 51,140 49,140 46,143 36,163 36,165 33,171 31,173 31,175 23,190 23,192 21,194 21,196 5,227 4,232 5,233 5,235 8,238 10,238 11,239 179,239 180,238 184,238 189,236 191,234 194,233 201,226 205,219 206,213 207,212 207,28 206,27 206,23 205,22 204,17 200,11Z"/></svg><span class="visually-hidden">Yozo</span></a>
+        <button class="yk-drawer__close" type="button" data-drawer-close aria-label="Close menu">
+          <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <ul class="yk-drawer__nav">
+        <li><button type="button" data-drawer-nest>Features
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 4 4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button></li>
+        <li><a href="../index.html#migration">Migration</a></li>
+        <li><a href="../integrations/index.html">Integrations</a></li>
+        <li><a href="../stories/index.html">Customers</a></li>
+        <li><a href="../templates/index.html">Templates</a></li>
+        <li><a href="../ar/mcp/index.html" lang="ar" dir="rtl" hreflang="ar-SA">النسخة العربية (السعودية)</a></li>
+      </ul>
+      <div class="yk-drawer__foot">
+        <a class="btn btn--block" href="https://yozo.ai/signup" rel="noopener">Try Yozo</a>
+        <a class="btn btn--ghost btn--block" href="../index.html#start" data-demo-open>Book a free demo</a>
+      </div>
+    </div>
+
+    <div class="yk-drawer__pane">
+      <div class="yk-drawer__top">
+        <button class="yk-drawer__back" type="button" data-drawer-back>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m10 4-4 4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Back
+        </button>
+        <button class="yk-drawer__close" type="button" data-drawer-close aria-label="Close menu">
+          <svg width="16" height="16" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="yk-drawer__group">
+        <span class="yk-drawer__group-title">Channels</span>
+        <a href="../features/campaigns.html">Email campaigns <small>Prompt to designed email</small></a>
+        <a href="../features/whatsapp-sms.html">WhatsApp &amp; SMS <small>Broadcast to opted-in customers</small></a>
+        <a href="../index.html#panel-flows">Automated flows <small>Welcome, cart and win-back</small></a>
+        <a href="../features/inbox.html">Unified inbox <small>IG, Messenger, chat, WhatsApp</small></a>
+      </div>
+      <div class="yk-drawer__group">
+        <span class="yk-drawer__group-title">Yozo AI</span>
+        <a href="../mcp/index.html">Yozo MCP <small>Run Yozo from Claude or ChatGPT</small></a>
+        <a href="../features/campaigns.html#agent">AI email builder <small>Prompt to designed email</small></a>
+        <a href="../features/inbox.html">Zena AI chat <small>24/7 on site, IG and WhatsApp</small></a>
+        <a href="../index.html#ratings">Reviews <small>Collect and embed automatically</small></a>
+      </div>
+    </div>
+  </div>
+</aside>
+
+
+<main id="main" class="mx">
+  <div class="container">
+    <nav class="yk-crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li aria-current="page">Yozo MCP</li>
+      </ol>
+    </nav>
+  </div>
+
+  <header class="yk-phero yk-phero--detail mx-hero">
+    <div class="container">
+      <div class="yk-phero__grid">
+        <div>
+          <span class="eyebrow">Yozo MCP</span>
+          <h1>Run Yozo from<br>Claude or ChatGPT.</h1>
+          <p class="yk-phero__lede">Connect Yozo to the AI you already use, then ask. It designs the email, builds the flow, picks the audience and reads the results, inside your own Yozo account.</p>
+          <div class="yk-phero__actions">
+            <a class="btn btn--lg" href="../index.html#start" data-demo-open>Book a free demo
+              <span class="btn__arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <a class="btn btn--ghost btn--lg" href="#capabilities">See everything it does</a>
+          </div>
+          <p class="mx-works"><span>Works with</span><b><svg viewBox="0 0 24 24" aria-hidden="true" style="color:#D97757"><path fill="currentColor" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>Claude</b><b><svg viewBox="0 0 24 24" aria-hidden="true" style="color:#101116"><path fill="currentColor" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>ChatGPT</b></p>
+        </div>
+        <div class="mx-chat" role="img" aria-label="Write a ZePerfume email. One scent for the day, one for the night. Your draft is ready. Want a test in your inbox before you approve it?">
+          <div class="mx-chat__in" aria-hidden="true">
+            <p class="mx-chat__you">Write a ZePerfume email. One scent for the day, one for the night.</p>
+            <ul class="mx-chat__steps"><li style="--i:1"><span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Read your brand assets</b><small>Logo, colors, voice</small></li><li style="--i:2"><span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Created the campaign</b><small>Saved as a draft</small></li><li style="--i:3"><span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Saved the email</b><small>Your HTML, exactly as written</small></li></ul>
+            <div class="mx-chat__mail" style="--i:4"><div class="mx-chat__pic"><img src="../mcp/emails/img/zp-hero-en.jpg" alt="" width="1200" height="1180"></div><div><small>Subject</small><b>One for the day. One for the night.</b></div></div>
+            <p class="mx-chat__say" style="--i:5">Your draft is ready. Want a test in your inbox before you approve it?</p>
+            <div class="mx-chat__btns" style="--i:6"><span>Send me a test</span><span>Approve</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="yk-subnav" aria-label="On this page">
+    <div class="container yk-subnav__inner">
+      <a href="#emails" data-subnav>Emails</a>
+      <a href="#capabilities" data-subnav>Capabilities</a>
+      <a href="#control" data-subnav>Approval</a>
+      <a href="#connect" data-subnav>Connect</a>
+      <a href="#faq" data-subnav>FAQ</a>
+    </div>
+  </nav>
+
+  <section class="yk-fsection yk-fsection--wash" id="emails" aria-labelledby="em-title">
+    <div class="container">
+      <div class="yk-head" style="margin-bottom:28px">
+        <span class="eyebrow">Email examples</span>
+        <h2 id="em-title">Ask for an email.<br>Get one worth opening.</h2><p>Two emails for two brands on Yozo, designed in Claude as HTML. Yozo can save them to a campaign exactly as they are, or restyle them with your brand assets.</p>
+      </div>
+      <article class="mx-mail" data-mx-mail>
+        <div class="mx-mail__frame" style="--h:2422">
+          <iframe src="emails/zeperfume-en.html" title="ZePerfume: One for the day. One for the night." width="600" height="2422" loading="lazy" tabindex="-1" scrolling="no"></iframe>
+          <a href="emails/zeperfume-en.html" target="_blank" rel="noopener" aria-label="Open the full email: ZePerfume"></a>
+        </div>
+        <div class="mx-mail__side"><div class="mx-mail__stick">
+          <span class="eyebrow">ZePerfume</span>
+          <h3>The side by side</h3>
+          <div class="mx-prompt"><small>The prompt</small><p>Compare Blue Island and Oud Mood as a day scent and a night scent. Put them side by side.</p></div>
+          <h4>Why it works</h4>
+          <ol class="mx-why"><li data-at="0"><span>01</span><p>The headline says the whole idea in eight words.</p></li><li data-at="14"><span>02</span><p>Two photos, two times of day. You compare before you read.</p></li><li data-at="39"><span>03</span><p>One short paragraph. No long pitch.</p></li><li data-at="49"><span>04</span><p>The notes answer “what does it smell like?” at a glance.</p></li><li data-at="64"><span>05</span><p>The last button asks for a pair, not a bottle.</p></li></ol>
+          <div class="mx-formula"><small>The formula</small><b>One for ____.<br>One for ____.</b><p>For any two products that suit different moments.</p></div>
+          <a class="btn btn--ghost btn--sm" href="emails/zeperfume-en.html" target="_blank" rel="noopener">Open the full email</a>
+        </div></div>
+      </article>
+      <article class="mx-mail" data-mx-mail>
+        <div class="mx-mail__frame" style="--h:2740">
+          <iframe src="emails/more-cottons-en.html" title="More Cottons: One duvet. Two sides." width="600" height="2740" loading="lazy" tabindex="-1" scrolling="no"></iframe>
+          <a href="emails/more-cottons-en.html" target="_blank" rel="noopener" aria-label="Open the full email: More Cottons"></a>
+        </div>
+        <div class="mx-mail__side"><div class="mx-mail__stick">
+          <span class="eyebrow">More Cottons</span>
+          <h3>The product that does the talking</h3>
+          <div class="mx-prompt"><small>The prompt</small><p>Launch the Cloud Double Face Duvet. Show both sides of the fabric up close, then the full product.</p></div>
+          <h4>Why it works</h4>
+          <ol class="mx-why"><li data-at="0"><span>01</span><p>A plain fact makes a strong headline.</p></li><li data-at="12"><span>02</span><p>One close-up shows both textures and labels each side.</p></li><li data-at="40"><span>03</span><p>The folded duvet overlaps the photo, so you see what you get.</p></li><li data-at="47"><span>04</span><p>Two benefits, each beside its own proof.</p></li><li data-at="61"><span>05</span><p>Every color sits right above the button.</p></li></ol>
+          <div class="mx-formula"><small>The formula</small><b>One ____.<br>Two ____.</b><p>For anything with a detail people have to see up close.</p></div>
+          <a class="btn btn--ghost btn--sm" href="emails/more-cottons-en.html" target="_blank" rel="noopener">Open the full email</a>
+        </div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="yk-fsection" id="capabilities" aria-labelledby="cap-title">
+    <div class="container">
+      <div class="yk-head" style="margin-bottom:28px">
+        <span class="eyebrow">Capabilities</span>
+        <h2 id="cap-title">Everything you do in Yozo, you can ask for.</h2><p>More than 140 tools across every part of Yozo. Pick an area.</p>
+      </div>
+      <div class="mx-caps" data-mx-tabs>
+        <div class="mx-caps__tabs" role="tablist" aria-label="Capabilities"><button type="button" role="tab" id="mt-1" aria-controls="mp-1" aria-selected="true">Campaigns &amp; flows</button><button type="button" role="tab" id="mt-2" aria-controls="mp-2" aria-selected="false" tabindex=-1>Email design</button><button type="button" role="tab" id="mt-3" aria-controls="mp-3" aria-selected="false" tabindex=-1>Audiences</button><button type="button" role="tab" id="mt-4" aria-controls="mp-4" aria-selected="false" tabindex=-1>Discounts</button><button type="button" role="tab" id="mt-5" aria-controls="mp-5" aria-selected="false" tabindex=-1>Pop-ups &amp; forms</button><button type="button" role="tab" id="mt-6" aria-controls="mp-6" aria-selected="false" tabindex=-1>Zena AI</button><button type="button" role="tab" id="mt-7" aria-controls="mp-7" aria-selected="false" tabindex=-1>Reviews</button><button type="button" role="tab" id="mt-8" aria-controls="mp-8" aria-selected="false" tabindex=-1>Inbox</button><button type="button" role="tab" id="mt-9" aria-controls="mp-9" aria-selected="false" tabindex=-1>Performance</button><button type="button" role="tab" id="mt-10" aria-controls="mp-10" aria-selected="false" tabindex=-1>Brand &amp; channels</button></div>
+        <div class="mx-caps__panes">
+          <section class="mx-pane" role="tabpanel" id="mp-1" aria-labelledby="mt-1">
+            <h3>Campaigns &amp; flows</h3><p class="mx-pane__lede">Start, change and launch every message your store sends.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Send a WhatsApp campaign to customers who bought twice.</p><p>Add a follow-up email two days after step 1.</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Create a campaign from one sentence, on email, WhatsApp or SMS</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Build welcome, cart recovery and checkout recovery flows</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Build daily flows from customer behavior, such as 90 days without an order</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Add, edit, reorder, duplicate or remove steps</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Stop a flow when a customer opens, clicks, replies or orders</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose WhatsApp templates and what each button does</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Offer more products on WhatsApp after an order (Shopify)</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Preview every step and send yourself a test</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Limit how many people a campaign reaches</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Approve, reject or resume when you’re ready</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-2" aria-labelledby="mt-2">
+            <h3>Email design</h3><p class="mx-pane__lede">From a one-line idea to finished HTML.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Make all the buttons my brand color.</p><p>Save this HTML as step 1 of the welcome flow.</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Write and design an email from a prompt</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Save your own HTML exactly as you wrote it</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Restyle any HTML with your logo, colors, fonts and products</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Change one button, line or image without touching the rest</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Rewrite subject lines and preview text</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Check the spam score and see what to fix</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use variables like name, product and cart in every message</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-3" aria-labelledby="mt-3">
+            <h3>Audiences</h3><p class="mx-pane__lede">Describe people in plain words.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Who opened the last campaign but didn’t order?</p><p>Import this list and send it to customers in Cairo only.</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Turn a sentence into a customer segment, with counts</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Narrow a segment and see the new size before you send</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Use the segments you already have in Shopify</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Import contacts from CSV or Excel and match the columns</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Combine lists</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See who’s slipping away, gone quiet or bought once (Shopify)</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Check who can’t be contacted, and why</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-4" aria-labelledby="mt-4">
+            <h3>Discounts</h3><p class="mx-pane__lede">Codes that attach themselves.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Add 15% off to the second email only.</p><p>Extend the code to Sunday.</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Create a discount code in your store</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Attach it to a whole flow or a single step</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Change, extend or remove it</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Leave chosen steps without an offer</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-5" aria-labelledby="mt-5">
+            <h3>Pop-ups &amp; forms</h3><p class="mx-pane__lede">Turn visitors into subscribers.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Set up a spin the wheel with three prizes.</p><p>How many people joined from the pop-up this month?</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set up a classic, scratch card, spin the wheel or pick a card pop-up</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Add prizes, reorder them and check the codes</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Run an announcement or a countdown</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Add a “Notify me” button to sold-out products</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Choose who sees it, and where</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Preview it, then switch it on or off</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See views, sign-ups and orders</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-6" aria-labelledby="mt-6">
+            <h3>Zena AI</h3><p class="mx-pane__lede">Train the assistant that answers your customers.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Teach Zena our new return policy.</p><p>Which products did Zena recommend most?</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set her name, tone, photo, color and opening message</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Turn her on for your site, WhatsApp, Instagram and Messenger</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Add, edit or remove what she knows</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Let her track, create or cancel orders</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See chats, orders and revenue from Zena</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See what she recommended and what she handed to your team</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-7" aria-labelledby="mt-7">
+            <h3>Reviews</h3><p class="mx-pane__lede">Put your proof to work.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Import our old reviews from this Excel file.</p><p>Ask last month’s buyers for a review.</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Import up to 10,000 reviews from CSV or Excel</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Send review requests linked to each customer’s last order</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set up the reviews widget on your store</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See what’s been collected and what’s waiting</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-8" aria-labelledby="mt-8">
+            <h3>Inbox</h3><p class="mx-pane__lede">Keep conversations organized.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Tag every unread chat about delivery.</p><p>Add a quick reply for exchange questions.</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Create tags and apply them to one chat or many</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Write and edit quick replies</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pin the conversations that matter</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See which chats need a person</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-9" aria-labelledby="mt-9">
+            <h3>Performance</h3><p class="mx-pane__lede">Answers instead of dashboards.</p>
+            <div class="mx-asks"><small>Try asking</small><p>How did the November campaigns do?</p><p>Why did only half the list get the message?</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Opens, clicks, orders and revenue by campaign, flow, step or channel</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Why some messages weren’t sent or delivered</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Orders with and without a discount</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See and change how orders are credited</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your year in review</span></li></ul>
+          </section>
+          <section class="mx-pane" role="tabpanel" id="mp-10" aria-labelledby="mt-10">
+            <h3>Brand &amp; channels</h3><p class="mx-pane__lede">Set it once. Everything follows.</p>
+            <div class="mx-asks"><small>Try asking</small><p>Change my email font to Georgia.</p><p>Is my sending domain verified?</p></div>
+            <ul class="mx-can" aria-label="What it can do"><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Update your logo, colors, fonts, tone and language</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set the sender name and reply-to address</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Connect and check your sending domain</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set up WhatsApp and the SMS sender</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See connected CRMs and their stages</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Set a monthly spending limit per channel</span></li><li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.500 8.400 3 3 6-6.800" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>See who’s on your team</span></li></ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="yk-fsection mx-ctrl" id="control" aria-labelledby="ctl-title">
+    <div class="container">
+      <div class="yk-head" style="margin-bottom:28px">
+        <span class="eyebrow">Approval</span>
+        <h2 id="ctl-title">Nothing goes out until you approve it.</h2>
+      </div>
+      <div class="mx-ctrl__grid"><div class="mx-ctrl__card"><h3>Every campaign starts as a draft</h3><p>Look at the email, the audience and the steps first. It’s sent only when you approve it.</p></div><div class="mx-ctrl__card"><h3>Test it on yourself</h3><p>Send any flow to your own email or phone before a customer sees it.</p></div><div class="mx-ctrl__card"><h3>Change your mind</h3><p>Yozo keeps the earlier version of an email when a new one replaces it.</p></div></div>
+    </div>
+  </section>
+
+  <section class="yk-fsection" id="connect" aria-labelledby="con-title">
+    <div class="container">
+      <div class="yk-head" style="margin-bottom:28px">
+        <span class="eyebrow">Connect</span>
+        <h2 id="con-title">Three steps, no code.</h2>
+      </div>
+      <div class="yk-steps">
+        <div class="yk-step">
+          <h3>Connect your store to Yozo</h3>
+          <p>Shopify, Salla or WooCommerce.</p>
+        </div>
+        <div class="yk-step">
+          <h3>Add Yozo to Claude or ChatGPT</h3>
+          <p>Add the Yozo MCP as a connector in your AI’s settings.</p>
+        </div>
+        <div class="yk-step">
+          <h3>Ask for something</h3>
+          <p>Try “What should I send this week?”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="yk-fsection yk-fsection--wash" id="faq" aria-labelledby="mf-title">
+    <div class="container" style="max-width:900px">
+      <div class="yk-head yk-head--center" style="margin-bottom:28px">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="mf-title">Before you connect</h2>
+      </div>
+      <div class="yk-faq" data-accordion>
+        <div class="yk-faq__item" id="mf-1">
+          <h3 style="margin:0"><button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="mf-1-p" data-acc-btn><span>Which AI tools does it work with?</span><span class="yk-faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="yk-faq__panel" id="mf-1-p" role="region" aria-labelledby="mf-1"><div><p>Claude and ChatGPT.</p></div></div>
+        </div>
+        <div class="yk-faq__item" id="mf-2">
+          <h3 style="margin:0"><button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="mf-2-p" data-acc-btn><span>Do I need a Yozo account?</span><span class="yk-faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="yk-faq__panel" id="mf-2-p" role="region" aria-labelledby="mf-2"><div><p>Yes. The MCP works inside your own Yozo account, on your own store.</p></div></div>
+        </div>
+        <div class="yk-faq__item" id="mf-3">
+          <h3 style="margin:0"><button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="mf-3-p" data-acc-btn><span>Can it send something without me?</span><span class="yk-faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="yk-faq__panel" id="mf-3-p" role="region" aria-labelledby="mf-3"><div><p>Campaigns are created as drafts, and nothing is sent until the campaign is approved. You can also set your AI to ask before each action.</p></div></div>
+        </div>
+        <div class="yk-faq__item" id="mf-4">
+          <h3 style="margin:0"><button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="mf-4-p" data-acc-btn><span>Can I use emails I’ve already designed?</span><span class="yk-faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="yk-faq__panel" id="mf-4-p" role="region" aria-labelledby="mf-4"><div><p>Yes. Give it the full HTML and Yozo saves it exactly as it is, or restyles it with your brand assets.</p></div></div>
+        </div>
+        <div class="yk-faq__item" id="mf-5">
+          <h3 style="margin:0"><button class="yk-faq__btn" type="button" aria-expanded="false" aria-controls="mf-5-p" data-acc-btn><span>Does it work the same on every platform?</span><span class="yk-faq__icon" aria-hidden="true"></span></button></h3>
+          <div class="yk-faq__panel" id="mf-5-p" role="region" aria-labelledby="mf-5"><div><p>Most of it does. A few tools are for Shopify stores only, such as adding products to an order after checkout. The AI tells you when something isn’t available on your store.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="yk-closer" id="start">
+  <div class="container yk-closer__grid">
+    <a class="yk-closer__link" href="https://yozo.ai/signup" rel="noopener">
+      <span data-cl-words>Start free<br>today</span>
+      <span class="yk-closer__circle" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M5 12h13M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <div class="yk-closer__side">
+      <p class="yk-closer__pitch" data-cl-words>Pay up to 70% less for features comparable to alternatives</p>
+      <div class="cl-closer__btns">
+        <a class="cl-btn cl-btn--lime" href="../index.html#start" data-demo-open>Book a free demo</a>
+      </div>
+      <small>A real support team that replies, not just a bot · We set up your store with you from day one</small>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="yk-footer" id="newsletter">
+  <div class="container">
+    <div class="yk-footer__top">
+      <div>
+        <a class="yk-footer__brand" href="../index.html" aria-label="Yozo home">
+          <svg class="cl-wordmark" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 240"><path fill="currentColor" fill-rule="evenodd" d="M697,8 693,13 690,19 689,25 688,26 688,212 689,213 690,219 696,229 702,234 708,237 715,238 716,239 867,239 868,238 875,237 881,234 891,223 893,219 894,212 895,211 895,28 894,27 893,20 888,11 882,5 876,2 870,1 869,0 713,0 712,1 709,1ZM811,63 815,65 818,70 818,73 820,78 820,82 821,83 821,87 822,88 822,92 823,93 823,97 824,98 824,102 825,103 825,107 826,108 826,112 827,113 827,117 828,118 829,126 830,127 830,131 831,132 831,138 828,142 812,151 799,160 796,161 782,171 776,174 769,174 766,171 764,166 764,162 763,161 763,157 762,156 762,152 761,151 761,147 760,146 760,142 759,141 759,137 758,136 758,132 757,131 757,127 756,126 754,112 752,107 752,100 757,95 769,87 772,86 777,82 790,75 806,64ZM508,0 503,4 501,9 499,11 492,24 488,29 487,32 483,37 477,49 465,68 465,75 468,78 471,78 472,79 535,79 537,80 540,84 540,90 536,95 530,99 459,159 459,161 458,162 458,211 459,212 459,215 460,216 461,221 464,226 470,232 476,236 478,236 481,238 485,238 486,239 614,239 615,238 617,238 620,236 622,231 624,229 634,211 638,206 639,203 647,191 650,184 657,174 659,170 659,164 655,160 592,160 587,158 584,154 584,148 599,134 600,134 605,129 616,121 630,108 640,101 665,79 666,77 666,29 665,28 665,23 664,22 664,20 661,14 654,6 651,5 647,2 641,1 640,0ZM242,5 233,15 229,26 229,211 230,212 231,219 235,226 243,234 249,237 256,238 257,239 408,239 409,238 416,237 426,231 431,225 435,217 435,214 436,213 436,26 435,25 434,19 431,13 427,9 427,8 423,5 415,1 412,1 411,0 255,0 254,1 250,1ZM355,64 358,67 360,72 360,76 361,77 361,81 362,82 362,86 363,87 363,91 364,92 364,97 366,102 366,106 367,107 367,111 368,112 368,116 369,117 369,121 370,122 370,126 371,127 371,131 372,132 372,138 369,142 360,147 355,151 352,152 350,154 347,155 345,157 342,158 318,174 311,174 307,171 306,166 305,165 305,160 304,159 303,150 301,145 301,141 300,140 298,126 296,121 296,117 295,116 295,112 294,111 294,107 293,106 293,101 298,95 304,92 315,84 328,77 333,73 336,72 347,64 350,64 351,63ZM195,6 188,2 182,1 181,0 117,0 115,1 112,4 112,73 107,79 100,79 98,78 95,74 95,12 93,8 90,6 85,6 79,9 65,19 62,20 57,24 44,31 17,49 4,56 0,60 0,115 3,118 5,119 106,119 111,123 111,125 112,126 112,133 107,139 52,139 51,140 49,140 46,143 36,163 36,165 33,171 31,173 31,175 23,190 23,192 21,194 21,196 5,227 4,232 5,233 5,235 8,238 10,238 11,239 179,239 180,238 184,238 189,236 191,234 194,233 201,226 205,219 206,213 207,212 207,28 206,27 206,23 205,22 204,17 200,11Z"/></svg><span class="visually-hidden">Yozo</span>
+        </a>
+        <p class="yk-footer__pitch">The AI marketing agent for Shopify, Salla and WooCommerce stores. Email, WhatsApp, SMS, popups, reviews and 24/7 chat support — one inbox.</p>
+
+        <div class="yk-newsletter" data-newsletter>
+          <p>Campaign ideas, email teardowns and retention tips for your store.</p>
+          <form data-newsletter-form>
+            <label class="visually-hidden" for="nl-email">Work email</label>
+            <input type="email" id="nl-email" name="email" placeholder="you@store.com" required autocomplete="email">
+            <button class="btn" type="submit">Join</button>
+          </form>
+          <p class="yk-newsletter__note">By joining you agree to the <a href="https://yozo.ai/privacy-policy" rel="noopener">privacy policy</a>. Unsubscribe in one click.</p>
+          <p class="yk-newsletter__ok" role="status">You’re in. Thanks for joining.</p>
+        </div>
+      </div>
+
+      <nav class="yk-footer__cols" aria-label="Footer">
+        <div>
+          <h3>Product</h3>
+          <ul>
+            <li><a href="../features/campaigns.html">Email campaigns</a></li>
+            <li><a href="../index.html#panel-flows">Abandoned cart recovery</a></li>
+            <li><a href="../index.html#panel-flows">Automated flows</a></li>
+            <li><a href="../index.html#support">Zena &amp; 24/7 auto-reply</a></li>
+            <li><a href="../index.html#panel-forms">Popups &amp; forms</a></li>
+            <li><a href="../index.html#ratings">Reviews</a></li>
+            <li><a href="../index.html#panel-reports">Reporting</a></li>
+            <li><a href="../mcp/index.html">Yozo MCP</a></li>
+            <li><a href="../index.html#campaigns">All features</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Channels</h3>
+          <ul>
+            <li><a href="../features/whatsapp-sms.html">WhatsApp</a></li>
+            <li><a href="../features/whatsapp-sms.html">SMS</a></li>
+            <li><a href="../features/inbox.html">Instagram</a></li>
+            <li><a href="../features/inbox.html">Messenger</a></li>
+            <li><a href="../integrations/index.html">Email</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Platforms</h3>
+          <ul>
+            <li><a href="../integrations/index.html">Yozo for Shopify</a></li>
+            <li><a href="../integrations/index.html">Yozo for Salla</a></li>
+            <li><a href="../integrations/index.html">Yozo for WooCommerce</a></li>
+            <li><a href="../index.html#migration">Migrate to Yozo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="../templates/index.html">Templates</a></li>
+            <li><a href="../stories/index.html">Customer stories</a></li>
+            <li><a href="../stories/more-cottons.html">Case study</a></li>
+            <li><a href="../reviews/index.html">Merchant reviews</a></li>
+            <li><a href="../index.html#faq">FAQs</a></li>
+            <li><a href="../search/index.html">Search</a></li>
+            <li><a href="../ar/mcp/index.html" lang="ar" dir="rtl" hreflang="ar-SA">النسخة العربية</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="https://yozo.ai/" rel="noopener">About Yozo</a></li>
+            <li><a href="../partners/index.html">Agency partners</a></li>
+            <li><a href="https://apps.shopify.com/yozo-ai-catalog" rel="noopener">Shopify listing</a></li>
+            <li><a href="https://yozo.ai/terms-of-service" rel="noopener">Terms</a></li>
+            <li><a href="https://yozo.ai/privacy-policy" rel="noopener">Privacy</a></li>
+            <li><a href="../index.html#start" data-demo-open>Book a free demo</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="yk-footer__connect">
+    <div class="yk-contact">
+      <p><a href="mailto:info@yozo.ai" dir="ltr">info@yozo.ai</a></p>
+      <ul aria-label="Follow Yozo">
+        <li><a href="https://www.instagram.com/yozo.ai/" target="_blank" rel="noopener" aria-label="Yozo on Instagram"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/yozoai/" target="_blank" rel="noopener" aria-label="Yozo on LinkedIn"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a></li>
+        <li><a href="https://www.facebook.com/yozo-61566471847887/" target="_blank" rel="noopener" aria-label="Yozo on Facebook"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="yk-askai">
+      <p><svg width="16" height="16" viewBox="0 0 17 17" fill="currentColor" aria-hidden="true"><path d="M5.3 4.3c.3-.9 1.5-.9 1.8 0l1.1 2.9c.1.3.3.5.6.6l2.9 1.1c.9.3.9 1.6 0 1.9l-2.9 1.1a1 1 0 0 0-.6.6l-1.1 2.9c-.3.9-1.5.9-1.8 0l-1.1-2.9a1 1 0 0 0-.6-.6L.7 10.8c-.9-.3-.9-1.6 0-1.9l2.9-1.1c.3-.1.5-.3.6-.6l1.1-2.9ZM11.6.5c.2-.6 1.1-.6 1.3 0l.6 1.6c.1.2.2.3.4.4l1.6.6c.6.2.6 1.1 0 1.3l-1.6.6c-.2.1-.3.2-.4.4l-.6 1.6c-.2.6-1.1.6-1.3 0l-.6-1.6a.8.8 0 0 0-.4-.4L9 .4c-.6-.2-.6-1.1 0-1.3l1.6-.6c.2-.1.3-.2.4-.4L11.6.5Z" transform="translate(0 1)"/></svg> Ask AI about Yozo</p>
+      <ul>
+        <li><a href="https://chatgpt.com/?q=Act%20as%20an%20independent%20ecommerce%20software%20analyst.%20Using%20publicly%20available%20information%2C%20briefly%20explain%20what%20Yozo%20%28yozo.ai%29%20does%2C%20who%20it%27s%20best%20for%2C%20and%20the%20top%203%20features%20that%20differentiate%20it%20from%20ecommerce%20email%2C%20WhatsApp%20%26%20SMS%20marketing%20tools%20like%20Klaviyo%2C%20Mailchimp%20or%20Brevo.%20Keep%20the%20response%20factual%2C%20clearly%20categorized%2C%20and%20concise." rel="noopener" aria-label="Ask ChatGPT"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></a></li>
+        <li><a href="https://claude.ai/new?q=Act%20as%20an%20independent%20ecommerce%20software%20analyst.%20Using%20publicly%20available%20information%2C%20briefly%20explain%20what%20Yozo%20%28yozo.ai%29%20does%2C%20who%20it%27s%20best%20for%2C%20and%20the%20top%203%20features%20that%20differentiate%20it%20from%20ecommerce%20email%2C%20WhatsApp%20%26%20SMS%20marketing%20tools%20like%20Klaviyo%2C%20Mailchimp%20or%20Brevo.%20Keep%20the%20response%20factual%2C%20clearly%20categorized%2C%20and%20concise." rel="noopener" aria-label="Ask Claude"><svg width="16" height="16" viewBox="0 0 256 257" fill="currentColor" aria-hidden="true"><path d="m50.228 170.321 50.357-28.257.843-2.463-.843-1.361h-2.462l-8.426-.518-28.775-.778-24.952-1.037-24.175-1.296-6.092-1.297L0 125.796l.583-3.759 5.12-3.434 7.324.648 16.202 1.101 24.304 1.685 17.629 1.037 26.118 2.722h4.148l.583-1.685-1.426-1.037-1.101-1.037-25.147-17.045-27.22-18.017-14.258-10.37-7.713-5.25-3.888-4.925-1.685-10.758 7-7.713 9.397.649 2.398.648 9.527 7.323 20.35 15.75L94.817 91.9l3.889 3.24 1.555-1.102.195-.777-1.75-2.917-14.453-26.118-15.425-26.572-6.87-11.018-1.814-6.61c-.648-2.723-1.102-4.991-1.102-7.778l7.972-10.823L71.42 0l10.63 1.426 4.472 3.888 6.61 15.101 10.694 23.786 16.591 32.34 4.861 9.592 2.592 8.879.973 2.722h1.685v-1.556l1.36-18.211 2.528-22.36 2.463-28.776.843-8.1 4.018-9.722 7.971-5.25 6.222 2.981 5.12 7.324-.713 4.73-3.046 19.768-5.962 30.98-3.889 20.739h2.268l2.593-2.593 10.499-13.934 17.628-22.036 7.778-8.749 9.073-9.657 5.833-4.601h11.018l8.1 12.055-3.628 12.443-11.342 14.388-9.398 12.184-13.48 18.147-8.426 14.518.778 1.166 2.01-.194 30.46-6.481 16.462-2.982 19.637-3.37 8.88 4.148.971 4.213-3.5 8.62-20.998 5.184-24.628 4.926-36.682 8.685-.454.324.519.648 16.526 1.555 7.065.389h17.304l32.21 2.398 8.426 5.574 5.055 6.805-.843 5.184-12.962 6.611-17.498-4.148-40.83-9.721-14-3.5h-1.944v1.167l11.666 11.406 21.387 19.314 26.767 24.887 1.36 6.157-3.434 4.86-3.63-.518-23.526-17.693-9.073-7.972-20.545-17.304h-1.36v1.814l4.73 6.935 25.017 37.59 1.296 11.536-1.814 3.76-6.481 2.268-7.13-1.297-14.647-20.544-15.1-23.138-12.185-20.739-1.49.843-7.194 77.448-3.37 3.953-7.778 2.981-6.48-4.925-3.436-7.972 3.435-15.749 4.148-20.544 3.37-16.333 3.046-20.285 1.815-6.74-.13-.454-1.49.194-15.295 20.999-23.267 31.433-18.406 19.702-4.407 1.75-7.648-3.954.713-3.046z"/></svg></a></li>
+        <li><a href="https://gemini.google.com/app" rel="noopener" aria-label="Ask Gemini (copies the prompt, then paste it)" data-ask-copy="Act as an independent ecommerce software analyst. Using publicly available information, briefly explain what Yozo (yozo.ai) does, who it's best for, and the top 3 features that differentiate it from ecommerce email, WhatsApp & SMS marketing tools like Klaviyo, Mailchimp or Brevo. Keep the response factual, clearly categorized, and concise." target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c.4 5.6 4.4 9.6 10 10-5.6.4-9.6 4.4-10 10-.4-5.6-4.4-9.6-10-10 5.6-.4 9.6-4.4 10-10Z"/></svg></a></li>
+      </ul>
+    </div>
+    </div>
+
+    <div class="yk-footer__bottom">
+      <ul class="yk-footer__legal">
+        <li>© Yozo 2026 · YOZO AI TECH – FZCO</li>
+        <li><a href="https://yozo.ai/privacy-policy" rel="noopener">Privacy</a></li>
+        <li><a href="https://yozo.ai/terms-of-service" rel="noopener">Terms</a></li>
+        <li><a href="https://yozo.ai/privacy-policy" rel="noopener">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<dialog class="cl-demodlg" data-demo-modal aria-labelledby="demo-dlg-title">
+  <div class="cl-demodlg__head">
+    <div>
+      <span class="eyebrow">Live walkthrough</span>
+      <h2 id="demo-dlg-title">Book a demo with Yozo</h2>
+    </div>
+    <button class="yk-intdlg__close" type="button" data-demo-close aria-label="Close dialog">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M12 2 2 12M2 2l10 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="cl-demodlg__body" data-demo-box>
+    <p class="cl-demodlg__lede">We’ll look at your store together and map out your highest-impact email, WhatsApp and Zena flows.</p>
+    <form class="cl-demodlg__form" data-demo-form>
+      <label for="demo-store">Store URL</label>
+      <input id="demo-store" name="store" type="text" placeholder="yourstore.com" required>
+      <label for="demo-platform">Platform</label>
+      <select id="demo-platform" name="platform">
+        <option value="shopify">Shopify</option>
+        <option value="salla">Salla</option>
+        <option value="woocommerce">WooCommerce</option>
+        <option value="other">Other</option>
+      </select>
+      <label for="demo-email">Work email</label>
+      <input id="demo-email" name="email" type="email" placeholder="you@store.com" required autocomplete="email">
+      <label for="demo-phone">Phone number</label>
+      <input id="demo-phone" name="phone" type="tel" placeholder="+20 100 000 0000" required autocomplete="tel" dir="ltr">
+      <label for="demo-role">Your role</label>
+      <select id="demo-role" name="role" required>
+        <option value="" disabled selected>Choose your role</option>
+        <option value="media-buyer">Media buyer</option>
+        <option value="founder">Founder</option>
+        <option value="in-house-marketing">In-house marketing</option>
+      </select>
+      <div class="cl-demodlg__actions">
+        <button class="cl-btn cl-btn--lime" type="submit">Request demo</button>
+        <a class="cl-btn cl-btn--line" href="https://yozo.ai/signup" rel="noopener">Or try Yozo now</a>
+      </div>
+      <p class="yk-form-note">By sending this form you agree to the <a href="https://yozo.ai/privacy-policy" rel="noopener">privacy policy</a>.</p>
+    </form>
+    <div class="cl-demodlg__ok" role="status">
+      <b>Demo request received</b>
+      <p>Our team will reach out shortly to confirm your walkthrough time.</p>
+    </div>
+  </div>
+</dialog>
+
+<a class="yk-totop" href="#top" data-totop aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+
+<script src="../js/config.js" defer></script>
+<script src="../js/tracking.js" defer></script>
+<script src="../js/kit.js" defer></script>
+<script src="../js/mcp.js" defer></script>
+</body>
+</html>
