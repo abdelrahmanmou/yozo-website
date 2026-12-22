@@ -173,8 +173,12 @@
 .mx-proof .mx-wide > p b { display: block; margin-bottom: 18px; color: var(--yk); font-family: var(--font-display); font-size: clamp(4rem, 6.4vw, 6.4rem); font-weight: 600; line-height: .86; letter-spacing: -.055em; }
 
 /* ---------- emails: each one scrolls through its frame with the page ---------- */
-.mx-card--mail .mx-media { height: clamp(560px, 62vw, 860px); background: var(--yl); }
-.mx-card--mail + .mx-card--mail .mx-media { height: clamp(520px, 54vw, 750px); background: #24262d; }
+/* the card stays put under the header while its email scrolls; the spacer is the scroll distance (js/mcp.js) */
+.mx-pin { min-width: 0; }
+.mx-pin::after { content: ""; display: block; height: calc(var(--travel, 0) * 1px); }
+.mx-card--mail { position: sticky; top: var(--pin-top, 90px); }
+.mx-card--mail .mx-media { height: clamp(380px, calc(100vh - var(--pin-top, 90px) - 20px), 860px); height: clamp(380px, calc(100svh - var(--pin-top, 90px) - 20px), 860px); background: var(--yl); }
+.mx-pin + .mx-pin .mx-media { background: #24262d; }
 .mx-mailbox { position: absolute; inset: 0; width: min(100% - 40px, 480px); margin-inline: auto; transform: translateY(var(--y, 32px)); height: calc(var(--h) * var(--s, .8) * 1px); overflow: hidden; border-radius: 18px; }
 .mx-mailbox iframe { position: absolute; left: 0; top: 0; display: block; width: 600px; max-width: none; border: 0; pointer-events: none; transform: scale(var(--s, .8)); transform-origin: 0 0; }
 .mx .mx-card--mail h4 { margin: 22px 0 6px; font-size: 1.06rem; }
@@ -250,7 +254,6 @@ html[dir="rtl"] .yk-clean .mx .mx-head h2 { line-height: 1.34; }
   .mx-pic { font-size: calc(100cqw / 36); }
   .mx-pic > .yf { inset-inline-start: 1.6em; }
   .mx-pic--mail > img { inset-inline-start: 8.4em; }
-  .mx-card--mail .mx-media, .mx-card--mail + .mx-card--mail .mx-media { height: 640px; }
   .mx-flows .ya .yf { font-size: 11px; }
 }
 @media (max-width: 600px) {
