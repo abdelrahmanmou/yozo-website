@@ -4391,3 +4391,13 @@ html[dir="rtl"] .cl-heroA__demo svg{transform:scaleX(-1)}
 .yk-contact ul{display:flex;gap:10px;margin:0;padding:0;list-style:none}
 .yk-contact li a{display:grid;place-items:center;width:40px;height:40px;border:1px solid rgb(255 255 255 / .28);border-radius:50%;color:#fff;transition:background .2s,color .2s}
 .yk-contact li a:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+
+/* ---------- homepage hero: light, black headline, blue second line, lime button ---------- */
+.yk-clean .cl-hero--prompt{background:#f6f5f1;color:#0a0a0b;padding-bottom:clamp(72px,8vw,110px)}
+.yk-clean .cl-hero--prompt .cl-hero__glow{display:none}
+.yk-clean .cl-hero--prompt h1,
+.yk-clean .cl-hero--prompt .cl-hero__big,
+.yk-clean .cl-hero--prompt .cl-hero__lede{color:#0a0a0b}
+.yk-clean .cl-hero--prompt .cl-hero__soft,
+.yk-clean .cl-hero--prompt .cl-eyebrow{color:#0032f8}
+.yk-clean .cl-hero--prompt .cl-heroA__demo{box-shadow:0 10px 26px rgb(10 10 11/.12)}
