@@ -9023,3 +9023,8 @@ ol {
 .anim-card:focus-visible .anim-cover {
   opacity: 1;
 }
+
+/* form that could not be sent */
+.yk-form-error{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:#fdecec;color:#a11212;font-size:.88rem;line-height:1.5}
+.yk-form-error[hidden]{display:none}
+form[aria-busy="true"] button[type=submit]{opacity:.6;cursor:progress}

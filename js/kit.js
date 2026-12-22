@@ -584,19 +584,75 @@
     });
   });
 
-  /* ---------- newsletter ---------- */
+  /* ---------- forms: save to the Google Sheet (URL is set in js/config.js) ---------- */
 
-  $$("[data-newsletter]").forEach((box) => {
-    const form = $("form", box);
-    form?.addEventListener("submit", (event) => {
+  const saveLead = async (type, form) => {
+    const endpoint = window.YOZO_LEADS_ENDPOINT;
+    if (!endpoint) {
+      console.warn("Forms are not connected yet: set YOZO_LEADS_ENDPOINT in js/config.js");
+      return false;
+    }
+    const lead = Object.fromEntries(new FormData(form).entries());
+    lead.form = type;
+    lead.page = location.pathname;
+    lead.lang = document.documentElement.lang || "en";
+    try {
+      // text/plain avoids a preflight request, which Apps Script does not answer
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(lead),
+      });
+      return (await res.json()).ok === true;
+    } catch (error) {
+      return false;
+    }
+  };
+
+  const connectForm = (form, type, box) => {
+    if (!form) return;
+    const trap = document.createElement("input");
+    trap.name = "website";
+    trap.tabIndex = -1;
+    trap.autocomplete = "off";
+    trap.hidden = true;
+    form.append(trap);
+
+    const error = document.createElement("p");
+    error.className = "yk-form-error";
+    error.setAttribute("role", "alert");
+    error.hidden = true;
+    form.after(error);
+
+    const button = $("button[type=submit]", form);
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       if (!form.checkValidity()) {
         form.reportValidity();
         return;
       }
-      box.classList.add("is-done");
+      if (button?.disabled) return;
+      error.hidden = true;
+      if (button) button.disabled = true;
+      form.setAttribute("aria-busy", "true");
+      const saved = await saveLead(type, form);
+      form.removeAttribute("aria-busy");
+      if (button) button.disabled = false;
+      if (saved) {
+        box?.classList.add("is-done");
+        form.reset();
+        return;
+      }
+      error.textContent = document.documentElement.lang.startsWith("ar")
+        ? "ما قدرنا نرسل طلبك. جرّب مرة ثانية بعد شوي."
+        : "We couldn’t send that. Please try again in a moment.";
+      error.hidden = false;
     });
-  });
+  };
+
+  /* ---------- newsletter ---------- */
+
+  $$("[data-newsletter]").forEach((box) => connectForm($("form", box), "newsletter", box));
 
   /* ---------- progress + back to top + scrollspy ---------- */
 
@@ -854,18 +910,11 @@
     });
   }
 
-  /* ---------- integration request ---------- */
+  /* ---------- integration + customer story requests ---------- */
 
   $$("[data-request]").forEach((box) => {
     const form = $("[data-request-form]", box);
-    form?.addEventListener("submit", (event) => {
-      event.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      box.classList.add("is-done");
-    });
+    connectForm(form, form?.dataset.requestForm || "integration", box);
   });
 
   /* ---------- customer stories filter ---------- */
@@ -1538,27 +1587,7 @@
     demoModal.addEventListener("click", (event) => {
       if (event.target === demoModal) closeDemo();
     });
-    demoForm?.addEventListener("submit", (event) => {
-      event.preventDefault();
-      if (!demoForm.checkValidity()) {
-        demoForm.reportValidity();
-        return;
-      }
-      // Each request is posted to the leads endpoint (a Google Apps Script web app that appends a row
-      // to the leads sheet). Set it once in <meta name="yozo-leads-endpoint" content="https://...">.
-      const lead = Object.fromEntries(new FormData(demoForm).entries());
-      lead.page = location.pathname;
-      lead.lang = document.documentElement.lang || "en";
-      lead.submitted_at = new Date().toISOString();
-      const endpoint = document.querySelector('meta[name="yozo-leads-endpoint"]')?.content || window.YOZO_LEADS_ENDPOINT;
-      if (endpoint) {
-        try {
-          fetch(endpoint, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(lead) }).catch(() => {});
-        } catch (error) {}
-      }
-      demoBox?.classList.add("is-done");
-      demoForm.reset();
-    });
+    connectForm(demoForm, "demo", demoBox);
   }
 
   /* ---------- on the landing pages, keep same-page #x links hash-only ---------- */
