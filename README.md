@@ -33,7 +33,8 @@ The code and the list of events are in `js/tracking.js`.
 
 - `assets/img/share-en.png` and `share-ar.png` show when a page is shared. Their addresses in each
   page must be full URLs and use `https://yozo.ai/`. If the site goes live elsewhere, replace that
-  address in the `canonical` and `og:` tags of every page, and in `sitemap.xml`.
+  address in the `canonical`, `alternate` and `og:` tags of every page, in the `ld+json` block on both
+  homepages, and in `sitemap.xml`.
 - Icons: `favicon.ico`, `assets/img/favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`
   and `site.webmanifest`. Keep `favicon.ico` in the site's top folder.
 

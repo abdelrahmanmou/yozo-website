@@ -9028,3 +9028,7 @@ ol {
 .yk-form-error{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:#fdecec;color:#a11212;font-size:.88rem;line-height:1.5}
 .yk-form-error[hidden]{display:none}
 form[aria-busy="true"] button[type=submit]{opacity:.6;cursor:progress}
+
+/* privacy line under forms */
+.yk-form-note{margin:12px 0 0;font-size:.82rem;line-height:1.5;color:var(--ink-soft,#5b5d66)}
+.yk-form-note a,.yk-newsletter__note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
