@@ -40,7 +40,8 @@ The code and the list of events are in `js/tracking.js`.
 
 ## Yozo MCP page
 
-`mcp/` and `ar/mcp/`, with their own `css/mcp.css` and `js/mcp.js`. The email examples are standalone
+`mcp/` and `ar/mcp/`, with their own `css/mcp.css` and `js/mcp.js`. The flows panel is the homepage's
+feature panel, so these two pages also load `js/clean.js`. Page pictures are in `mcp/img/`. The email examples are standalone
 HTML emails in `mcp/emails/`, shown on the page in frames. If the server sends `X-Frame-Options` or
 `frame-ancestors`, allow frames from the same site.
 
